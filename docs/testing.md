@@ -180,3 +180,11 @@ For source 27 cards, inspect the retained bilingual screenshots in portrait and 
 - Conversación: elegir francés/coreano, hablar en cada sentido, detener/cancelar y corregir; color y voz deben corresponder al idioma elegido.
 - Dispositivo real: comprobar idioma sin modelo, descarga aceptada/rechazada, modo avión, voces ausentes, interrupciones, VoiceOver, letras grandes y texto coreano largo. La fixture DEBUG no certifica reconocimiento/traducción reales.
 - Evidencia y estado: [checkpoint](session-library-languages-checkpoint.md).
+
+
+## Italiano e hindi — 2026-12-04
+
+Ver [alcance, verificaciones y aceptación física](italian-hindi-languages.md).
+Las pruebas de idiomas y paquetes recorren los once idiomas, manteniendo los
+casos anteriores. Las nuevas pruebas distinguen `hi-IN` de `en-IN`, preservan
+texto devanagari y confirman que habilitar estos idiomas no activa Entrenar.

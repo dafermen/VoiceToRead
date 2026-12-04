@@ -411,6 +411,8 @@ struct LanguageColorsView: View {
                 colorPicker(.german, selection: $settings.germanColor)
                 colorPicker(.dutch, selection: $settings.dutchColor)
                 colorPicker(.russian, selection: $settings.russianColor)
+                colorPicker(.italian, selection: $settings.italianColor)
+                colorPicker(.hindi, selection: $settings.hindiColor)
             }
             Section("Preview") {
                 PlaybackTextCard(text: "Hola", language: .spanish, translated: false,

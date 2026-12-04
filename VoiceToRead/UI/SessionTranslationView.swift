@@ -493,6 +493,8 @@ struct LiveSpanishView: View {
     var germanColor: LanguageColor = .purple
     var dutchColor: LanguageColor = .orange
     var russianColor: LanguageColor = .green
+    var italianColor: LanguageColor = .green
+    var hindiColor: LanguageColor = .orange
     var compact = false
     var tighterSpacing = false
     var bottomContentInset: CGFloat = 0
@@ -500,7 +502,7 @@ struct LiveSpanishView: View {
     var paragraphStartTimes: [UUID: Double] = [:]
     var provisionalStartTime: Double? = nil
     private func color(for language: CaptureLanguage) -> LanguageColor {
-        switch language { case .english: englishColor; case .spanish: spanishColor; case .french: frenchColor; case .korean: koreanColor; case .japanese: japaneseColor; case .chinese: chineseColor; case .german: germanColor; case .dutch: dutchColor; case .russian: russianColor }
+        switch language { case .english: englishColor; case .spanish: spanishColor; case .french: frenchColor; case .korean: koreanColor; case .japanese: japaneseColor; case .chinese: chineseColor; case .german: germanColor; case .dutch: dutchColor; case .russian: russianColor; case .italian: italianColor; case .hindi: hindiColor }
     }
     @State private var buffer = LiveTranslationBuffer()
     @State private var job: TranslationJob?

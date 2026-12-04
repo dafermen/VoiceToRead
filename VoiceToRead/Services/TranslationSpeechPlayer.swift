@@ -442,6 +442,8 @@ enum PlaybackVoicePreference {
         case .german: "Hallo. Das ist die Stimme, mit der ich deutsche Texte vorlese."
         case .dutch: "Hallo. Dit is de stem waarmee ik Nederlandse teksten voorlees."
         case .russian: "Здравствуйте. Этим голосом я буду читать тексты на русском языке."
+        case .italian: "Ciao. Questa è la voce che userò per leggere i testi in italiano."
+        case .hindi: "नमस्ते। हिन्दी में पाठ पढ़ने के लिए यह आवाज़ इस्तेमाल होगी।"
         }
     }
 }

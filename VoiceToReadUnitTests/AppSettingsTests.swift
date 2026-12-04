@@ -463,3 +463,85 @@ extension AppSettingsTests {
         XCTAssertTrue(AppSettings(defaults: defaults).englishLearningEnabled)
     }
 }
+
+
+extension AppSettingsTests {
+    func testItalianProfilePersistsWithoutChangingInterfaceOrLearningVisibility() throws {
+        let suite = "ItalianProfile-" + UUID().uuidString
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let settings = AppSettings(defaults: defaults)
+        settings.interfaceLanguage = .spanish
+        settings.captureLanguage = .italian
+        settings.translationLanguage = .english
+        settings.italianColor = .purple
+        let reopened = AppSettings(defaults: defaults)
+        XCTAssertEqual(reopened.captureLanguage, .italian)
+        XCTAssertEqual(reopened.translationLanguage, .english)
+        XCTAssertEqual(reopened.interfaceLanguage, .spanish)
+        XCTAssertFalse(reopened.englishLearningEnabled)
+        XCTAssertEqual(reopened.color(for: .italian), .purple)
+        XCTAssertEqual(CaptureLanguage.italian.code, "it")
+        XCTAssertEqual(CaptureLanguage.italian.mode.fileSuffix, "it")
+        XCTAssertEqual(CaptureLanguage.italian.greeting, "Ciao")
+        XCTAssertEqual(try JSONDecoder().decode(CaptureLanguage.self,
+            from: JSONEncoder().encode(CaptureLanguage.italian)), .italian)
+        reopened.restoreLanguageColors()
+        XCTAssertEqual(AppSettings(defaults: defaults).italianColor, .green)
+        XCTAssertEqual(reopened.captureLanguage, .italian)
+    }
+
+    func testItalianVoicesAcceptItalianVariantsAndRejectOtherLanguages() {
+        let voices = [voice("IT", "it-IT", .female), voice("CH", "it_CH", .male),
+                      voice("EN", "en-US", .female), voice("ES", "es-ES", .male)]
+        XCTAssertEqual(Set(PlaybackVoicePreference.choices(for: .italian, in: voices).map(\.id)),
+                       Set(["IT", "CH"]))
+        XCTAssertEqual(PlaybackVoicePreference.identifier(for: .italian, voices: voices,
+            saved: "CH", systemDefault: "EN"), "CH")
+        XCTAssertNil(PlaybackVoicePreference.identifier(for: .italian,
+            voices: [voice("EN", "en-US", .female)], saved: "EN", systemDefault: "EN"))
+        XCTAssertFalse(PlaybackVoicePreference.sample(for: .italian).isEmpty)
+    }
+}
+
+
+extension AppSettingsTests {
+    func testHindiProfileAndItsColorsPersistWithoutEnablingEnglishLearning() throws {
+        let suite = "HindiProfile-" + UUID().uuidString
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let settings = AppSettings(defaults: defaults)
+        settings.interfaceLanguage = .spanish
+        settings.captureLanguage = .hindi
+        settings.translationLanguage = .italian
+        settings.hindiColor = .blue
+        let reopened = AppSettings(defaults: defaults)
+        XCTAssertEqual(reopened.captureLanguage, .hindi)
+        XCTAssertEqual(reopened.translationLanguage, .italian)
+        XCTAssertEqual(reopened.interfaceLanguage, .spanish)
+        XCTAssertFalse(reopened.englishLearningEnabled)
+        XCTAssertEqual(reopened.color(for: .hindi), .blue)
+        XCTAssertEqual(CaptureLanguage.hindi.rawValue, "hi-IN")
+        XCTAssertEqual(CaptureLanguage.hindi.code, "hi")
+        XCTAssertEqual(CaptureLanguage.hindi.mode.fileSuffix, "hi")
+        XCTAssertEqual(CaptureLanguage.hindi.speakAction, "हिन्दी में बोलें")
+        XCTAssertEqual(try JSONDecoder().decode(CaptureLanguage.self,
+            from: JSONEncoder().encode(CaptureLanguage.hindi)), .hindi)
+        reopened.captureLanguage = .italian
+        XCTAssertEqual(reopened.translationLanguage, .english)
+        reopened.restoreLanguageColors()
+        XCTAssertEqual(AppSettings(defaults: defaults).hindiColor, .orange)
+        XCTAssertEqual(reopened.interfaceLanguage, .spanish)
+    }
+
+    func testHindiVoiceSelectionDoesNotMistakeEnglishFromIndiaForHindi() {
+        let voices = [voice("HI", "hi_IN", .female), voice("EN-IN", "en-IN", .male),
+                      voice("IT", "it-IT", .female)]
+        XCTAssertEqual(PlaybackVoicePreference.choices(for: .hindi, in: voices).map(\.id), ["HI"])
+        XCTAssertEqual(PlaybackVoicePreference.identifier(for: .hindi, voices: voices,
+            saved: "EN-IN", systemDefault: "EN-IN"), "HI")
+        XCTAssertNil(PlaybackVoicePreference.identifier(for: .hindi,
+            voices: [voice("EN-IN", "en-IN", .male)], saved: "EN-IN", systemDefault: "EN-IN"))
+        XCTAssertFalse(PlaybackVoicePreference.sample(for: .hindi).isEmpty)
+    }
+}

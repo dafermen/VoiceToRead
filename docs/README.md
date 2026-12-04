@@ -1,5 +1,7 @@
 # Documentación de VoiceToRead
 
+
+- [Italiano e hindi: alcance, textos y validación — 2026-12-04](italian-hindi-languages.md).
 [Aprendizaje de inglés opcional y título común de Inicio — 2026-11-21](optional-english-learning.md).
 
 [Corrección de intercambio de idiomas y preparación de modelos — 2026-11-21](speech-preparation-and-language-swap.md).

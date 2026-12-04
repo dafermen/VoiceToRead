@@ -1,5 +1,7 @@
 # VoiceToRead
 
+[Italiano e hindi: idiomas, textos de apoyo y validación — 2026-12-04](docs/italian-hindi-languages.md).
+
 [Aprendizaje de inglés opcional y título común de Inicio — 2026-11-21](docs/optional-english-learning.md).
 
 [Corrección de intercambio de idiomas y preparación de modelos — 2026-11-21](docs/speech-preparation-and-language-swap.md).
@@ -12,7 +14,7 @@ Actualización de experiencia accesible: [guía de los ocho cambios](docs/access
 
 **Read what is being said.** Live captions, translation and language practice by InnovaLogic.
 
-VoiceToRead is a native iPhone/iPad app for following English, Spanish, French, Korean, Japanese, Mandarin Chinese, German, Dutch or Russian conversations (subject to on-device language availability), reviewing recordings and practicing a language. It offers reading support for people with hearing loss or low vision and adult-guided language activities for children. Captions and translations may contain errors; it is not a certified interpretation or medical service.
+VoiceToRead is a native iPhone/iPad app for following English, Spanish, French, Korean, Japanese, Mandarin Chinese, German, Dutch, Russian, Italian or Hindi conversations (subject to on-device language availability), reviewing recordings and practicing a language. It offers reading support for people with hearing loss or low vision and adult-guided language activities for children. Captions and translations may contain errors; it is not a certified interpretation or medical service.
 
 ## New independent project
 

@@ -82,6 +82,22 @@
         "participle": "возникший",
         "third": "возникает",
         "ing": "возникающий"
+      },
+      "hi": {
+        "meaning": "उत्पन्न होना",
+        "base": "उत्पन्न होना",
+        "past": "उत्पन्न हुआ",
+        "participle": "उत्पन्न हुआ",
+        "third": "उत्पन्न होता है",
+        "ing": "उत्पन्न हो रहा है"
+      },
+      "it": {
+        "meaning": "sorgere",
+        "base": "sorgere",
+        "past": "sorse",
+        "participle": "sorto",
+        "third": "sorge",
+        "ing": "sorgendo"
       }
     },
     "ipaUS": {
@@ -193,6 +209,26 @@
         "meaning": "быть / находиться",
         "past-was": "был / была / было",
         "past-were": "был / была / были"
+      },
+      "hi": {
+        "base": "होना",
+        "past": "था / थी / थे",
+        "participle": "रहा / रही / रहे",
+        "third": "है",
+        "ing": "हो रहा है",
+        "meaning": "होना",
+        "past-was": "था / थी",
+        "past-were": "थे / थीं"
+      },
+      "it": {
+        "base": "essere",
+        "past": "ero / eri / era / eravamo / eravate / erano",
+        "participle": "stato",
+        "third": "è",
+        "ing": "essendo",
+        "meaning": "essere",
+        "past-was": "ero / era",
+        "past-were": "eri / eravamo / eravate / erano"
       }
     },
     "ipaUS": {
@@ -288,6 +324,22 @@
         "third": "он / она / оно: бьет неоднократно",
         "ing": "бьющий",
         "meaning": "бить неоднократно"
+      },
+      "hi": {
+        "base": "पीटना",
+        "past": "पीटा",
+        "participle": "पीटा हुआ",
+        "third": "पीटता है",
+        "ing": "पीट रहा है",
+        "meaning": "पीटना"
+      },
+      "it": {
+        "base": "battere",
+        "past": "batté",
+        "participle": "battuto",
+        "third": "batte",
+        "ing": "battendo",
+        "meaning": "battere"
       }
     },
     "ipaUS": {
@@ -381,6 +433,22 @@
         "third": "он / она / оно: становится",
         "ing": "становящийся",
         "meaning": "начать быть чем-то"
+      },
+      "hi": {
+        "base": "बनना",
+        "past": "बन गया",
+        "participle": "बना हुआ",
+        "third": "बनता है",
+        "ing": "बन रहा है",
+        "meaning": "बन जाना"
+      },
+      "it": {
+        "base": "diventare",
+        "past": "diventò",
+        "participle": "diventato",
+        "third": "diventa",
+        "ing": "diventando",
+        "meaning": "diventare"
       }
     },
     "ipaUS": {
@@ -474,6 +542,22 @@
         "participle": "начатый",
         "third": "начинает",
         "ing": "начинающий"
+      },
+      "hi": {
+        "meaning": "शुरू करना",
+        "base": "शुरू करना",
+        "past": "शुरू किया",
+        "participle": "शुरू किया हुआ",
+        "third": "शुरू करता है",
+        "ing": "शुरू कर रहा है"
+      },
+      "it": {
+        "meaning": "iniziare",
+        "base": "iniziare",
+        "past": "iniziò",
+        "participle": "iniziato",
+        "third": "inizia",
+        "ing": "iniziando"
       }
     },
     "ipaUS": {
@@ -567,6 +651,22 @@
         "participle": "согнутый",
         "third": "сгибает",
         "ing": "сгибающий"
+      },
+      "hi": {
+        "meaning": "मोड़ना",
+        "base": "मोड़ना",
+        "past": "मोड़ा",
+        "participle": "मोड़ा हुआ",
+        "third": "मोड़ता है",
+        "ing": "मोड़ रहा है"
+      },
+      "it": {
+        "meaning": "piegare",
+        "base": "piegare",
+        "past": "piegò",
+        "participle": "piegato",
+        "third": "piega",
+        "ing": "piegando"
       }
     },
     "ipaUS": {
@@ -660,6 +760,22 @@
         "participle": "поставленный",
         "third": "ставит",
         "ing": "ставящий"
+      },
+      "hi": {
+        "meaning": "शर्त लगाना",
+        "base": "शर्त लगाना",
+        "past": "शर्त लगाई",
+        "participle": "शर्त लगाई हुई",
+        "third": "शर्त लगाता है",
+        "ing": "शर्त लगा रहा है"
+      },
+      "it": {
+        "meaning": "scommettere",
+        "base": "scommettere",
+        "past": "scommise",
+        "participle": "scommesso",
+        "third": "scommette",
+        "ing": "scommettendo"
       }
     },
     "ipaUS": {
@@ -753,6 +869,22 @@
         "participle": "предложенный",
         "third": "предлагает цену",
         "ing": "предлагающий цену"
+      },
+      "hi": {
+        "meaning": "बोली लगाना",
+        "base": "बोली लगाना",
+        "past": "बोली लगाई",
+        "participle": "बोली लगाई हुई",
+        "third": "बोली लगाता है",
+        "ing": "बोली लगा रहा है"
+      },
+      "it": {
+        "meaning": "offrire (all'asta)",
+        "base": "offrire",
+        "past": "offrì",
+        "participle": "offerto",
+        "third": "offre",
+        "ing": "offrendo"
       }
     },
     "ipaUS": {
@@ -846,6 +978,22 @@
         "participle": "укушенный",
         "third": "кусает",
         "ing": "кусающий"
+      },
+      "hi": {
+        "meaning": "काटना (दांत से)",
+        "base": "काटना",
+        "past": "काटा",
+        "participle": "काटा हुआ",
+        "third": "काटता है",
+        "ing": "काट रहा है"
+      },
+      "it": {
+        "meaning": "mordere",
+        "base": "mordere",
+        "past": "morse",
+        "participle": "morso",
+        "third": "morde",
+        "ing": "mordendo"
       }
     },
     "ipaUS": {
@@ -939,6 +1087,22 @@
         "participle": "подутый",
         "third": "дует",
         "ing": "дующий"
+      },
+      "hi": {
+        "meaning": "फूंक मारना",
+        "base": "फूंक मारना",
+        "past": "फूंका",
+        "participle": "फूंका हुआ",
+        "third": "फूंक मारता है",
+        "ing": "फूंक मार रहा है"
+      },
+      "it": {
+        "meaning": "soffiare",
+        "base": "soffiare",
+        "past": "soffiò",
+        "participle": "soffiato",
+        "third": "soffia",
+        "ing": "soffiando"
       }
     },
     "ipaUS": {
@@ -1032,6 +1196,22 @@
         "participle": "сломанный",
         "third": "ломает",
         "ing": "ломающий"
+      },
+      "hi": {
+        "meaning": "तोड़ना",
+        "base": "तोड़ना",
+        "past": "तोड़ा",
+        "participle": "टूटा हुआ",
+        "third": "तोड़ता है",
+        "ing": "तोड़ रहा है"
+      },
+      "it": {
+        "meaning": "rompere",
+        "base": "rompere",
+        "past": "ruppe",
+        "participle": "rotto",
+        "third": "rompe",
+        "ing": "rompendo"
       }
     },
     "ipaUS": {
@@ -1125,6 +1305,22 @@
         "third": "приносит",
         "ing": "приносящий",
         "meaning": "нести в место"
+      },
+      "hi": {
+        "base": "लाना",
+        "past": "लाया",
+        "participle": "लाया हुआ",
+        "third": "लाता है",
+        "ing": "ला रहा है",
+        "meaning": "लाना"
+      },
+      "it": {
+        "base": "portare",
+        "past": "portò",
+        "participle": "portato",
+        "third": "porta",
+        "ing": "portando",
+        "meaning": "portare"
       }
     },
     "ipaUS": {
@@ -1218,6 +1414,22 @@
         "participle": "транслированный",
         "third": "транслирует",
         "ing": "транслирующий"
+      },
+      "hi": {
+        "meaning": "प्रसारित करना",
+        "base": "प्रसारित करना",
+        "past": "प्रसारित किया",
+        "participle": "प्रसारित किया हुआ",
+        "third": "प्रसारित करता है",
+        "ing": "प्रसारित कर रहा है"
+      },
+      "it": {
+        "meaning": "trasmettere",
+        "base": "trasmettere",
+        "past": "trasmise",
+        "participle": "trasmesso",
+        "third": "trasmette",
+        "ing": "trasmettendo"
       }
     },
     "ipaUS": {
@@ -1311,6 +1523,22 @@
         "third": "строит",
         "ing": "строящий",
         "meaning": "создавать структуру"
+      },
+      "hi": {
+        "base": "बनाना",
+        "past": "बनाया",
+        "participle": "बनाया हुआ",
+        "third": "बनाता है",
+        "ing": "बना रहा है",
+        "meaning": "निर्माण करना"
+      },
+      "it": {
+        "base": "costruire",
+        "past": "costruì",
+        "participle": "costruito",
+        "third": "costruisce",
+        "ing": "costruendo",
+        "meaning": "costruire"
       }
     },
     "ipaUS": {
@@ -1404,6 +1632,22 @@
         "participle": "сожженный",
         "third": "жжет",
         "ing": "жгущий"
+      },
+      "hi": {
+        "meaning": "जलाना",
+        "base": "जलाना",
+        "past": "जलाया",
+        "participle": "जला हुआ",
+        "third": "जलाता है",
+        "ing": "जला रहा है"
+      },
+      "it": {
+        "meaning": "bruciare",
+        "base": "bruciare",
+        "past": "bruciò",
+        "participle": "bruciato",
+        "third": "brucia",
+        "ing": "bruciando"
       }
     },
     "ipaUS": {
@@ -1497,6 +1741,22 @@
         "participle": "лопнувший",
         "third": "рвётся",
         "ing": "лопаясь"
+      },
+      "hi": {
+        "meaning": "अचानक फटना",
+        "base": "फटना",
+        "past": "फटा",
+        "participle": "फटा हुआ",
+        "third": "फटता है",
+        "ing": "फट रहा है"
+      },
+      "it": {
+        "meaning": "scoppiare all'improvviso",
+        "base": "scoppiare",
+        "past": "scoppiò",
+        "participle": "scoppiato",
+        "third": "scoppia",
+        "ing": "scoppiando"
       }
     },
     "ipaUS": {
@@ -1590,6 +1850,22 @@
         "third": "покупает",
         "ing": "покупая",
         "meaning": "получать, заплатив"
+      },
+      "hi": {
+        "base": "खरीदना",
+        "past": "खरीदा",
+        "participle": "खरीदा हुआ",
+        "third": "खरीदता है",
+        "ing": "खरीद रहा है",
+        "meaning": "पैसे देकर लेना"
+      },
+      "it": {
+        "base": "comprare",
+        "past": "comprò",
+        "participle": "comprato",
+        "third": "compra",
+        "ing": "comprando",
+        "meaning": "ottenere pagando"
       }
     },
     "ipaUS": {
@@ -1683,6 +1959,22 @@
         "participle": "брошенный",
         "third": "бросает",
         "ing": "бросая"
+      },
+      "hi": {
+        "meaning": "किसी दिशा में फेंकना",
+        "base": "फेंकना",
+        "past": "फेंका",
+        "participle": "फेंका हुआ",
+        "third": "फेंकता है",
+        "ing": "फेंक रहा है"
+      },
+      "it": {
+        "meaning": "lanciare in una direzione",
+        "base": "lanciare",
+        "past": "lanciò",
+        "participle": "lanciato",
+        "third": "lancia",
+        "ing": "lanciando"
       }
     },
     "ipaUS": {
@@ -1776,6 +2068,22 @@
         "participle": "пойманный",
         "third": "ловит",
         "ing": "ловя"
+      },
+      "hi": {
+        "meaning": "पकड़ना",
+        "base": "पकड़ना",
+        "past": "पकड़ा",
+        "participle": "पकड़ा हुआ",
+        "third": "पकड़ता है",
+        "ing": "पकड़ रहा है"
+      },
+      "it": {
+        "meaning": "afferrare/catturare",
+        "base": "prendere",
+        "past": "prese",
+        "participle": "preso",
+        "third": "prende",
+        "ing": "prendendo"
       }
     },
     "ipaUS": {
@@ -1869,6 +2177,22 @@
         "participle": "выбранный",
         "third": "выбирает",
         "ing": "выбирая"
+      },
+      "hi": {
+        "meaning": "विकल्पों में से चुनना",
+        "base": "चुनना",
+        "past": "चुना",
+        "participle": "चुना हुआ",
+        "third": "चुनता है",
+        "ing": "चुन रहा है"
+      },
+      "it": {
+        "meaning": "scegliere da opzioni",
+        "base": "scegliere",
+        "past": "scelse",
+        "participle": "scelto",
+        "third": "sceglie",
+        "ing": "scegliendo"
       }
     },
     "ipaUS": {
@@ -1962,6 +2286,22 @@
         "third": "приходит",
         "ing": "приходя",
         "meaning": "двигаться к месту"
+      },
+      "hi": {
+        "base": "आना",
+        "past": "आया",
+        "participle": "आया हुआ",
+        "third": "आता है",
+        "ing": "आ रहा है",
+        "meaning": "किसी स्थान की ओर आना"
+      },
+      "it": {
+        "base": "venire",
+        "past": "venne",
+        "participle": "venuto",
+        "third": "viene",
+        "ing": "venendo",
+        "meaning": "avvicinarsi/venire"
       }
     },
     "ipaUS": {
@@ -2055,6 +2395,22 @@
         "participle": "стоящий",
         "third": "стоит",
         "ing": "стоящий"
+      },
+      "hi": {
+        "meaning": "मूल्य लगना",
+        "base": "मूल्य लगना",
+        "past": "मूल्य लगा",
+        "participle": "मूल्य लगा हुआ",
+        "third": "मूल्य लगता है",
+        "ing": "मूल्य लग रहा है"
+      },
+      "it": {
+        "meaning": "richiedere un pagamento",
+        "base": "costare",
+        "past": "costò",
+        "participle": "costato",
+        "third": "costa",
+        "ing": "costando"
       }
     },
     "ipaUS": {
@@ -2148,6 +2504,22 @@
         "participle": "крадущийся",
         "third": "крадётся",
         "ing": "крадущийся"
+      },
+      "hi": {
+        "meaning": "धीरे-धीरे चुपचाप चलना",
+        "base": "रेंगना",
+        "past": "रेंगा",
+        "participle": "रेंगा हुआ",
+        "third": "रेंगता है",
+        "ing": "रेंग रहा है"
+      },
+      "it": {
+        "meaning": "muoversi piano e con attenzione",
+        "base": "strisciare",
+        "past": "strisciò",
+        "participle": "strisciato",
+        "third": "striscia",
+        "ing": "strisciando"
       }
     },
     "ipaUS": {
@@ -2241,6 +2613,22 @@
         "participle": "кукарекающий",
         "third": "кукарекает",
         "ing": "кукарекая"
+      },
+      "hi": {
+        "meaning": "मुर्गे का बाँग देना",
+        "base": "बांग देना",
+        "past": "बांग दी",
+        "participle": "बांग दी हुई",
+        "third": "बांग देता है",
+        "ing": "बांग दे रहा है"
+      },
+      "it": {
+        "meaning": "canto del gallo",
+        "base": "cantare",
+        "past": "cantò",
+        "participle": "cantato",
+        "third": "canta",
+        "ing": "cantando"
       }
     },
     "ipaUS": {
@@ -2334,6 +2722,22 @@
         "third": "режет",
         "ing": "режущий",
         "meaning": "делить острым инструментом"
+      },
+      "hi": {
+        "base": "काटना",
+        "past": "काटा",
+        "participle": "काटा हुआ",
+        "third": "काटता है",
+        "ing": "काट रहा है",
+        "meaning": "तेज औजार से काटना"
+      },
+      "it": {
+        "base": "tagliare",
+        "past": "tagliò",
+        "participle": "tagliato",
+        "third": "taglia",
+        "ing": "tagliando",
+        "meaning": "dividere con qualcosa di affilato"
       }
     },
     "ipaUS": {
@@ -2427,6 +2831,22 @@
         "participle": "справившийся",
         "third": "справляется",
         "ing": "справляясь"
+      },
+      "hi": {
+        "meaning": "समस्या या स्थिति को संभालना",
+        "base": "निपटना",
+        "past": "निपटा",
+        "participle": "निपटा हुआ",
+        "third": "निपटता है",
+        "ing": "निपट रहा है"
+      },
+      "it": {
+        "meaning": "occuparsi di un problema/situazione",
+        "base": "occuparsi",
+        "past": "si occupò",
+        "participle": "occupatosi",
+        "third": "si occupa",
+        "ing": "occupandosi"
       }
     },
     "ipaUS": {
@@ -2520,6 +2940,22 @@
         "third": "делает",
         "ing": "делая",
         "meaning": "выполнять действие"
+      },
+      "hi": {
+        "base": "करना",
+        "past": "किया",
+        "participle": "किया हुआ",
+        "third": "करता है",
+        "ing": "कर रहा है",
+        "meaning": "कोई कार्य करना"
+      },
+      "it": {
+        "base": "fare",
+        "past": "fece",
+        "participle": "fatto",
+        "third": "fa",
+        "ing": "facendo",
+        "meaning": "eseguire un'azione"
       }
     },
     "ipaUS": {
@@ -2613,6 +3049,22 @@
         "participle": "нарисованный",
         "third": "рисует",
         "ing": "рисуя"
+      },
+      "hi": {
+        "meaning": "रेखाओं से चित्र बनाना",
+        "base": "चित्र बनाना",
+        "past": "चित्र बनाया",
+        "participle": "चित्र बनाया हुआ",
+        "third": "चित्र बनाता है",
+        "ing": "चित्र बना रहा है"
+      },
+      "it": {
+        "meaning": "realizzare un disegno",
+        "base": "disegnare",
+        "past": "disegnò",
+        "participle": "disegnato",
+        "third": "disegna",
+        "ing": "disegnando"
       }
     },
     "ipaUS": {
@@ -2706,6 +3158,22 @@
         "participle": "видевший сны",
         "third": "видит сны",
         "ing": "видя сны"
+      },
+      "hi": {
+        "meaning": "सोते समय सपने देखना",
+        "base": "सपना देखना",
+        "past": "सपना देखा",
+        "participle": "सपना देखा हुआ",
+        "third": "सपना देखता है",
+        "ing": "सपना देख रहा है"
+      },
+      "it": {
+        "meaning": "sognare durante il sonno",
+        "base": "sognare",
+        "past": "sognò",
+        "participle": "sognato",
+        "third": "sogna",
+        "ing": "sognando"
       }
     },
     "ipaUS": {
@@ -2799,6 +3267,22 @@
         "third": "пьёт",
         "ing": "пьющий",
         "meaning": "принимать жидкость в рот"
+      },
+      "hi": {
+        "base": "पीना",
+        "past": "पिया",
+        "participle": "पिया हुआ",
+        "third": "पीता है",
+        "ing": "पी रहा है",
+        "meaning": "पेय पदार्थ पीना"
+      },
+      "it": {
+        "base": "bere",
+        "past": "bevve",
+        "participle": "bevuto",
+        "third": "beve",
+        "ing": "bevendo",
+        "meaning": "introdurre liquido in bocca"
       }
     },
     "ipaUS": {
@@ -2892,6 +3376,22 @@
         "participle": "водивший",
         "third": "водит",
         "ing": "водя"
+      },
+      "hi": {
+        "meaning": "वाहन चलाना",
+        "base": "चलाना",
+        "past": "चलाया",
+        "participle": "चलाया हुआ",
+        "third": "चलाता है",
+        "ing": "चला रहा है"
+      },
+      "it": {
+        "meaning": "guidare",
+        "base": "guidare",
+        "past": "guidò",
+        "participle": "guidato",
+        "third": "guida",
+        "ing": "guidando"
       }
     },
     "ipaUS": {
@@ -2985,6 +3485,22 @@
         "third": "ест",
         "ing": "кушая",
         "meaning": "принимать пищу"
+      },
+      "hi": {
+        "base": "खाना",
+        "past": "खाया",
+        "participle": "खाया हुआ",
+        "third": "खाता है",
+        "ing": "खा रहा है",
+        "meaning": "खाना खाना"
+      },
+      "it": {
+        "base": "mangiare",
+        "past": "mangiò",
+        "participle": "mangiato",
+        "third": "mangia",
+        "ing": "mangiando",
+        "meaning": "mangiare"
       }
     },
     "ipaUS": {
@@ -3078,6 +3594,22 @@
         "participle": "упавший",
         "third": "падает",
         "ing": "падая"
+      },
+      "hi": {
+        "meaning": "गिरना",
+        "base": "गिरना",
+        "past": "गिरा",
+        "participle": "गिरा हुआ",
+        "third": "गिरता है",
+        "ing": "गिर रहा है"
+      },
+      "it": {
+        "meaning": "cadere",
+        "base": "cadere",
+        "past": "cadde",
+        "participle": "caduto",
+        "third": "cade",
+        "ing": "cadendo"
       }
     },
     "ipaUS": {
@@ -3171,6 +3703,22 @@
         "participle": "чувствовал",
         "third": "чувствует",
         "ing": "чувствуя"
+      },
+      "hi": {
+        "meaning": "महसूस करना",
+        "base": "महसूस करना",
+        "past": "महसूस किया",
+        "participle": "महसूस किया हुआ",
+        "third": "महसूस करता है",
+        "ing": "महसूस कर रहा है"
+      },
+      "it": {
+        "meaning": "sentire",
+        "base": "sentire",
+        "past": "sentì",
+        "participle": "sentito",
+        "third": "sente",
+        "ing": "sentendo"
       }
     },
     "ipaUS": {
@@ -3264,6 +3812,22 @@
         "participle": "найденный",
         "third": "находит",
         "ing": "находя"
+      },
+      "hi": {
+        "meaning": "खोजना या पता लगाना",
+        "base": "खोजना",
+        "past": "ढूंढा",
+        "participle": "पाया गया",
+        "third": "ढूंढता है",
+        "ing": "ढूंढ रहा है"
+      },
+      "it": {
+        "meaning": "trovare",
+        "base": "trovare",
+        "past": "trovò",
+        "participle": "trovato",
+        "third": "trova",
+        "ing": "trovando"
       }
     },
     "ipaUS": {
@@ -3357,6 +3921,22 @@
         "participle": "подошедший",
         "third": "подходит",
         "ing": "подходя"
+      },
+      "hi": {
+        "meaning": "सही आकार में होना",
+        "base": "फिट होना",
+        "past": "फिट हुआ",
+        "participle": "फिट हुआ",
+        "third": "फिट होता है",
+        "ing": "फिट हो रहा है"
+      },
+      "it": {
+        "meaning": "entrare",
+        "base": "entrare",
+        "past": "entrò",
+        "participle": "entrato",
+        "third": "entra",
+        "ing": "entrando"
       }
     },
     "ipaUS": {
@@ -3450,6 +4030,22 @@
         "participle": "летевший",
         "third": "летает",
         "ing": "летая"
+      },
+      "hi": {
+        "meaning": "उड़ना",
+        "base": "उड़ना",
+        "past": "उड़ा",
+        "participle": "उड़ा हुआ",
+        "third": "उड़ता है",
+        "ing": "उड़ रहा है"
+      },
+      "it": {
+        "meaning": "volare",
+        "base": "volare",
+        "past": "volò",
+        "participle": "volato",
+        "third": "vola",
+        "ing": "volando"
       }
     },
     "ipaUS": {
@@ -3543,6 +4139,22 @@
         "participle": "запрещённый",
         "third": "запрещает",
         "ing": "запрещая"
+      },
+      "hi": {
+        "meaning": "मना करना",
+        "base": "मना करना",
+        "past": "मना किया",
+        "participle": "मना किया गया",
+        "third": "मना करता है",
+        "ing": "मना कर रहा है"
+      },
+      "it": {
+        "meaning": "vietare",
+        "base": "vietare",
+        "past": "vietò",
+        "participle": "vietato",
+        "third": "vieta",
+        "ing": "vietando"
       }
     },
     "ipaUS": {
@@ -3636,6 +4248,22 @@
         "participle": "прогнозированный",
         "third": "прогнозирует",
         "ing": "прогнозируя"
+      },
+      "hi": {
+        "meaning": "भविष्यवाणी करना",
+        "base": "भविष्यवाणी करना",
+        "past": "भविष्यवाणी की",
+        "participle": "भविष्यवाणी की गई",
+        "third": "भविष्यवाणी करता है",
+        "ing": "भविष्यवाणी कर रहा है"
+      },
+      "it": {
+        "meaning": "prevedere",
+        "base": "prevedere",
+        "past": "previde",
+        "participle": "previsto",
+        "third": "prevede",
+        "ing": "prevedendo"
       }
     },
     "ipaUS": {
@@ -3729,6 +4357,22 @@
         "participle": "забытый",
         "third": "забывает",
         "ing": "забывая"
+      },
+      "hi": {
+        "meaning": "भूल जाना",
+        "base": "भूलना",
+        "past": "भूल गया",
+        "participle": "भूल चुका",
+        "third": "भूलता है",
+        "ing": "भूल रहा है"
+      },
+      "it": {
+        "meaning": "dimenticare",
+        "base": "dimenticare",
+        "past": "dimenticò",
+        "participle": "dimenticato",
+        "third": "dimentica",
+        "ing": "dimenticando"
       }
     },
     "ipaUS": {
@@ -3822,6 +4466,22 @@
         "participle": "прощённый",
         "third": "прощает",
         "ing": "прощая"
+      },
+      "hi": {
+        "meaning": "माफ करना",
+        "base": "माफ करना",
+        "past": "माफ किया",
+        "participle": "माफ किया हुआ",
+        "third": "माफ करता है",
+        "ing": "माफ कर रहा है"
+      },
+      "it": {
+        "meaning": "perdonare",
+        "base": "perdonare",
+        "past": "perdonò",
+        "participle": "perdonato",
+        "third": "perdona",
+        "ing": "perdonando"
       }
     },
     "ipaUS": {
@@ -3915,6 +4575,22 @@
         "participle": "замороженный",
         "third": "замораживает",
         "ing": "замораживая"
+      },
+      "hi": {
+        "meaning": "जमाना",
+        "base": "जमाना",
+        "past": "जमाया",
+        "participle": "जमाया गया",
+        "third": "जमाता है",
+        "ing": "जमा रहा है"
+      },
+      "it": {
+        "meaning": "congelare",
+        "base": "congelare",
+        "past": "congelò",
+        "participle": "congelato",
+        "third": "congela",
+        "ing": "congelando"
       }
     },
     "ipaUS": {
@@ -4008,6 +4684,22 @@
         "participle": "полученный",
         "third": "получает",
         "ing": "получая"
+      },
+      "hi": {
+        "meaning": "प्राप्त करना",
+        "base": "पाना",
+        "past": "पाया",
+        "participle": "पाया गया",
+        "third": "पाता है",
+        "ing": "पा रहा है"
+      },
+      "it": {
+        "meaning": "ottenere",
+        "base": "ottenere",
+        "past": "ottenne",
+        "participle": "ottenuto",
+        "third": "ottiene",
+        "ing": "ottenendo"
       }
     },
     "ipaUS": {
@@ -4101,6 +4793,22 @@
         "third": "даёт",
         "ing": "давая",
         "meaning": "давать"
+      },
+      "hi": {
+        "base": "देना",
+        "past": "दिया",
+        "participle": "दिया गया",
+        "third": "देता है",
+        "ing": "दे रहा है",
+        "meaning": "देना"
+      },
+      "it": {
+        "base": "dare",
+        "past": "diede",
+        "participle": "dato",
+        "third": "dà",
+        "ing": "dando",
+        "meaning": "dare"
       }
     },
     "ipaUS": {
@@ -4194,6 +4902,22 @@
         "third": "идёт",
         "ing": "идя",
         "meaning": "перемещаться в другое место"
+      },
+      "hi": {
+        "base": "जाना",
+        "past": "गया",
+        "participle": "जा चुका",
+        "third": "जाता है",
+        "ing": "जा रहा है",
+        "meaning": "जाना"
+      },
+      "it": {
+        "base": "andare",
+        "past": "andò",
+        "participle": "andato",
+        "third": "va",
+        "ing": "andando",
+        "meaning": "andare"
       }
     },
     "ipaUS": {
@@ -4287,6 +5011,22 @@
         "participle": "выращенный",
         "third": "выращивает",
         "ing": "выращивая"
+      },
+      "hi": {
+        "meaning": "सब्ज़ी या पौधे उगाना",
+        "base": "उगाना",
+        "past": "उगाया",
+        "participle": "उगाया हुआ",
+        "third": "उगाता है",
+        "ing": "उगा रहा है"
+      },
+      "it": {
+        "meaning": "coltivare",
+        "base": "coltivare",
+        "past": "coltivai",
+        "participle": "coltivato",
+        "third": "coltiva",
+        "ing": "coltivando"
       }
     },
     "ipaUS": {
@@ -4380,6 +5120,22 @@
         "third": "ест",
         "ing": "принимая пищу",
         "meaning": "принимать пищу"
+      },
+      "hi": {
+        "base": "खाना",
+        "past": "खाया",
+        "participle": "खाया हुआ",
+        "third": "खाता है",
+        "ing": "खा रहा है",
+        "meaning": "खाना (भोजन करना)"
+      },
+      "it": {
+        "base": "pranzare",
+        "past": "pranzai",
+        "participle": "pranzato",
+        "third": "pranza",
+        "ing": "pranzando",
+        "meaning": "pranzare"
       }
     },
     "ipaUS": {
@@ -4473,6 +5229,22 @@
         "participle": "слышанный",
         "third": "слышит",
         "ing": "слыша"
+      },
+      "hi": {
+        "meaning": "सुनना",
+        "base": "सुनना",
+        "past": "सुना",
+        "participle": "सुना हुआ",
+        "third": "सुनता है",
+        "ing": "सुन रहा है"
+      },
+      "it": {
+        "meaning": "sentire",
+        "base": "sentire",
+        "past": "sentii",
+        "participle": "sentito",
+        "third": "sente",
+        "ing": "sentendo"
       }
     },
     "ipaUS": {
@@ -4566,6 +5338,22 @@
         "participle": "обработанный",
         "third": "обрабатывает",
         "ing": "обрабатывая"
+      },
+      "hi": {
+        "meaning": "पत्थर या लकड़ी काटना या तराशना",
+        "base": "तराशना",
+        "past": "तराशा",
+        "participle": "तराशा हुआ",
+        "third": "तराशता है",
+        "ing": "तराश रहा है"
+      },
+      "it": {
+        "meaning": "scolpire",
+        "base": "scolpire",
+        "past": "scolpii",
+        "participle": "scolpito",
+        "third": "scolpisce",
+        "ing": "scolpendo"
       }
     },
     "ipaUS": {
@@ -4659,6 +5447,22 @@
         "third": "ударяет",
         "ing": "ударя",
         "meaning": "ударять"
+      },
+      "hi": {
+        "base": "मारना",
+        "past": "मारा",
+        "participle": "मारा हुआ",
+        "third": "मारता है",
+        "ing": "मार रहा है",
+        "meaning": "मारना"
+      },
+      "it": {
+        "base": "colpire",
+        "past": "colpii",
+        "participle": "colpito",
+        "third": "colpisce",
+        "ing": "colpendo",
+        "meaning": "colpire"
       }
     },
     "ipaUS": {
@@ -4752,6 +5556,22 @@
         "participle": "причинивший боль",
         "third": "причиняет боль",
         "ing": "причиняя боль"
+      },
+      "hi": {
+        "meaning": "चोट पहुँचाना",
+        "base": "चोट पहुँचाना",
+        "past": "चोट पहुँचाई",
+        "participle": "चोट पहुँचाई हुई",
+        "third": "चोट पहुँचाता है",
+        "ing": "चोट पहुँचा रहा है"
+      },
+      "it": {
+        "meaning": "ferire",
+        "base": "ferire",
+        "past": "ferii",
+        "participle": "ferito",
+        "third": "ferisce",
+        "ing": "ferendo"
       }
     },
     "ipaUS": {
@@ -4845,6 +5665,22 @@
         "participle": "переплетённый",
         "third": "переплетает",
         "ing": "переплетая"
+      },
+      "hi": {
+        "meaning": "धागे या तत्वों को पिरोना या गूंथना",
+        "base": "पिरोना",
+        "past": "पिरोया",
+        "participle": "पिरोया हुआ",
+        "third": "पिरोता है",
+        "ing": "पिरो रहा है"
+      },
+      "it": {
+        "meaning": "intrecciare",
+        "base": "intrecciare",
+        "past": "intrecciai",
+        "participle": "intrecciato",
+        "third": "intreccia",
+        "ing": "intrecciando"
       }
     },
     "ipaUS": {
@@ -4938,6 +5774,22 @@
         "participle": "сохранённый",
         "third": "сохраняет",
         "ing": "сохраняя"
+      },
+      "hi": {
+        "meaning": "रखना/सहेजना",
+        "base": "रखना",
+        "past": "रखा",
+        "participle": "रखा हुआ",
+        "third": "रखता है",
+        "ing": "रख रहा है"
+      },
+      "it": {
+        "meaning": "tenere",
+        "base": "tenere",
+        "past": "tenni",
+        "participle": "tenuto",
+        "third": "tiene",
+        "ing": "tenendo"
       }
     },
     "ipaUS": {
@@ -5031,6 +5883,22 @@
         "third": "знает",
         "ing": "зная",
         "meaning": "иметь информацию"
+      },
+      "hi": {
+        "base": "जानना",
+        "past": "जानता था / जानती थी",
+        "participle": "ज्ञात",
+        "third": "जानता है",
+        "ing": "जान रहा है",
+        "meaning": "जानना"
+      },
+      "it": {
+        "base": "sapere",
+        "past": "seppi",
+        "participle": "saputo",
+        "third": "sa",
+        "ing": "sapendo",
+        "meaning": "sapere"
       }
     },
     "ipaUS": {
@@ -5124,6 +5992,22 @@
         "participle": "руководящий/возглавляемый",
         "third": "руководит",
         "ing": "руководя"
+      },
+      "hi": {
+        "meaning": "नेतृत्व करना",
+        "base": "नेतृत्व करना",
+        "past": "नेतृत्व किया",
+        "participle": "नेतृत्व किया हुआ",
+        "third": "नेतृत्व करता है",
+        "ing": "नेतृत्व कर रहा है"
+      },
+      "it": {
+        "meaning": "guidare",
+        "base": "guidare",
+        "past": "guidai",
+        "participle": "guidato",
+        "third": "guida",
+        "ing": "guidando"
       }
     },
     "ipaUS": {
@@ -5217,6 +6101,22 @@
         "participle": "выученный",
         "third": "учится",
         "ing": "учась"
+      },
+      "hi": {
+        "meaning": "सीखना",
+        "base": "सीखना",
+        "past": "सीखा",
+        "participle": "सीखा हुआ",
+        "third": "सीखता है",
+        "ing": "सीख रहा है"
+      },
+      "it": {
+        "meaning": "imparare",
+        "base": "imparare",
+        "past": "imparai",
+        "participle": "imparato",
+        "third": "impara",
+        "ing": "imparando"
       }
     },
     "ipaUS": {
@@ -5310,6 +6210,22 @@
         "participle": "покинутый",
         "third": "покидает",
         "ing": "покидая"
+      },
+      "hi": {
+        "meaning": "किसी जगह से निकलना",
+        "base": "निकलना",
+        "past": "निकला",
+        "participle": "निकला हुआ",
+        "third": "निकलता है",
+        "ing": "निकल रहा है"
+      },
+      "it": {
+        "meaning": "lasciare",
+        "base": "lasciare",
+        "past": "lasciai",
+        "participle": "lasciato",
+        "third": "lascia",
+        "ing": "lasciando"
       }
     },
     "ipaUS": {
@@ -5403,6 +6319,22 @@
         "participle": "одолженный",
         "third": "одалживает",
         "ing": "одалживая"
+      },
+      "hi": {
+        "meaning": "उधार देना",
+        "base": "उधार देना",
+        "past": "उधार दिया",
+        "participle": "उधार दिया हुआ",
+        "third": "उधार देता है",
+        "ing": "उधार दे रहा है"
+      },
+      "it": {
+        "meaning": "prestare",
+        "base": "prestare",
+        "past": "prestai",
+        "participle": "prestato",
+        "third": "presta",
+        "ing": "prestando"
       }
     },
     "ipaUS": {
@@ -5496,6 +6428,22 @@
         "participle": "позволенный",
         "third": "позволяет",
         "ing": "позволяя"
+      },
+      "hi": {
+        "meaning": "इजाज़त देना",
+        "base": "इजाज़त देना",
+        "past": "इजाज़त दी",
+        "participle": "दी हुई इजाज़त",
+        "third": "इजाज़त देता है",
+        "ing": "इजाज़त दे रहा है"
+      },
+      "it": {
+        "meaning": "permettere",
+        "base": "permettere",
+        "past": "permisi",
+        "participle": "permesso",
+        "third": "permette",
+        "ing": "permettendo"
       }
     },
     "ipaUS": {
@@ -5589,6 +6537,22 @@
         "participle": "лежащий",
         "third": "лежит",
         "ing": "лежа"
+      },
+      "hi": {
+        "meaning": "लेटना",
+        "base": "लेटना",
+        "past": "लेट गया",
+        "participle": "लेटे हुए",
+        "third": "लेटता है",
+        "ing": "लेट रहा है"
+      },
+      "it": {
+        "meaning": "stare sdraiato",
+        "base": "stare sdraiato",
+        "past": "stetti sdraiato",
+        "participle": "stato sdraiato",
+        "third": "sta sdraiato",
+        "ing": "stando sdraiato"
       }
     },
     "ipaUS": {
@@ -5682,6 +6646,22 @@
         "participle": "зажжённый",
         "third": "зажигает",
         "ing": "зажигая"
+      },
+      "hi": {
+        "meaning": "जलाना",
+        "base": "जलाना",
+        "past": "जलाया",
+        "participle": "जला हुआ",
+        "third": "जलाता है",
+        "ing": "जला रहा है"
+      },
+      "it": {
+        "meaning": "accendere",
+        "base": "accendere",
+        "past": "accese",
+        "participle": "acceso",
+        "third": "accende",
+        "ing": "accendendo"
       }
     },
     "ipaUS": {
@@ -5775,6 +6755,22 @@
         "participle": "проигранный",
         "third": "проигрывает",
         "ing": "проигрывая"
+      },
+      "hi": {
+        "meaning": "हारना",
+        "base": "हारना",
+        "past": "हारा",
+        "participle": "हारा हुआ",
+        "third": "हारता है",
+        "ing": "हार रहा है"
+      },
+      "it": {
+        "meaning": "perdere",
+        "base": "perdere",
+        "past": "perse",
+        "participle": "perso",
+        "third": "perde",
+        "ing": "perdendo"
       }
     },
     "ipaUS": {
@@ -5868,6 +6864,22 @@
         "participle": "сделанный",
         "third": "делает",
         "ing": "делая"
+      },
+      "hi": {
+        "meaning": "बनाना",
+        "base": "बनाना",
+        "past": "बनाया",
+        "participle": "बनाया हुआ",
+        "third": "बनाता है",
+        "ing": "बना रहा है"
+      },
+      "it": {
+        "meaning": "fare",
+        "base": "fare",
+        "past": "fece",
+        "participle": "fatto",
+        "third": "fa",
+        "ing": "facendo"
       }
     },
     "ipaUS": {
@@ -5961,6 +6973,22 @@
         "participle": "означавший",
         "third": "означает",
         "ing": "означая"
+      },
+      "hi": {
+        "meaning": "का अर्थ होना",
+        "base": "अर्थ होना",
+        "past": "अर्थ था",
+        "participle": "अर्थ रहा है",
+        "third": "अर्थ है",
+        "ing": "अर्थ रखते हुए"
+      },
+      "it": {
+        "meaning": "significare",
+        "base": "significare",
+        "past": "significò",
+        "participle": "significato",
+        "third": "significa",
+        "ing": "significando"
       }
     },
     "ipaUS": {
@@ -6054,6 +7082,22 @@
         "participle": "встреченный",
         "third": "встречает",
         "ing": "встречая"
+      },
+      "hi": {
+        "meaning": "मिलना",
+        "base": "मिलना",
+        "past": "मिला",
+        "participle": "मिला हुआ",
+        "third": "मिलता है",
+        "ing": "मिल रहा है"
+      },
+      "it": {
+        "meaning": "conoscere",
+        "base": "conoscere",
+        "past": "conobbe",
+        "participle": "conosciuto",
+        "third": "conosce",
+        "ing": "conoscendo"
       }
     },
     "ipaUS": {
@@ -6147,6 +7191,22 @@
         "participle": "перепутанный",
         "third": "ошибается",
         "ing": "ошибаясь"
+      },
+      "hi": {
+        "meaning": "गलत समझना",
+        "base": "गलत समझना",
+        "past": "गलत समझा",
+        "participle": "गलत समझा हुआ",
+        "third": "गलत समझता है",
+        "ing": "गलत समझ रहा है"
+      },
+      "it": {
+        "meaning": "confondere",
+        "base": "confondere",
+        "past": "confuse",
+        "participle": "confuso",
+        "third": "confonde",
+        "ing": "confondendo"
       }
     },
     "ipaUS": {
@@ -6240,6 +7300,22 @@
         "participle": "скошенный",
         "third": "косит",
         "ing": "кося"
+      },
+      "hi": {
+        "meaning": "घास काटना",
+        "base": "घास काटना",
+        "past": "घास काटी",
+        "participle": "कटी हुई घास",
+        "third": "घास काटता है",
+        "ing": "घास काट रहा है"
+      },
+      "it": {
+        "meaning": "tagliare il prato",
+        "base": "tagliare il prato",
+        "past": "tagliò il prato",
+        "participle": "tagliato il prato",
+        "third": "taglia il prato",
+        "ing": "tagliando il prato"
       }
     },
     "ipaUS": {
@@ -6333,6 +7409,22 @@
         "participle": "компенсированный",
         "third": "компенсирует",
         "ing": "компенсируя"
+      },
+      "hi": {
+        "meaning": "संतुलित करना",
+        "base": "संतुलित करना",
+        "past": "संतुलित किया",
+        "participle": "संतुलित किया हुआ",
+        "third": "संतुलित करता है",
+        "ing": "संतुलित कर रहा है"
+      },
+      "it": {
+        "meaning": "compensare",
+        "base": "compensare",
+        "past": "compensò",
+        "participle": "compensato",
+        "third": "compensa",
+        "ing": "compensando"
       }
     },
     "ipaUS": {
@@ -6426,6 +7518,22 @@
         "participle": "преодоленный",
         "third": "преодолевает",
         "ing": "преодолевая"
+      },
+      "hi": {
+        "meaning": "पर काबू पाना",
+        "base": "काबू पाना",
+        "past": "काबू पाया",
+        "participle": "काबू पाया हुआ",
+        "third": "काबू पाता है",
+        "ing": "काबू पा रहा है"
+      },
+      "it": {
+        "meaning": "superare",
+        "base": "superare",
+        "past": "superò",
+        "participle": "superato",
+        "third": "supera",
+        "ing": "superando"
       }
     },
     "ipaUS": {
@@ -6519,6 +7627,22 @@
         "participle": "переусердствовавший",
         "third": "переусердствует",
         "ing": "переусердствуя"
+      },
+      "hi": {
+        "meaning": "अत्यधिक करना",
+        "base": "अत्यधिक करना",
+        "past": "अत्यधिक किया",
+        "participle": "अत्यधिक किया हुआ",
+        "third": "अत्यधिक करता है",
+        "ing": "अत्यधिक कर रहा है"
+      },
+      "it": {
+        "meaning": "esagerare",
+        "base": "esagerare",
+        "past": "esagerò",
+        "participle": "esagerato",
+        "third": "esagera",
+        "ing": "esagerando"
       }
     },
     "ipaUS": {
@@ -6612,6 +7736,22 @@
         "participle": "контролировавший",
         "third": "надзирает",
         "ing": "надзирая"
+      },
+      "hi": {
+        "meaning": "पर्यवेक्षण करना",
+        "base": "पर्यवेक्षण करना",
+        "past": "पर्यवेक्षण किया",
+        "participle": "पर्यवेक्षित",
+        "third": "पर्यवेक्षण करता है",
+        "ing": "पर्यवेक्षण कर रहा है"
+      },
+      "it": {
+        "meaning": "supervisionare",
+        "base": "supervisionare",
+        "past": "supervisionò",
+        "participle": "supervisionato",
+        "third": "supervisiona",
+        "ing": "supervisionando"
       }
     },
     "ipaUS": {
@@ -6705,6 +7845,22 @@
         "participle": "обогнанный",
         "third": "обгоняет",
         "ing": "обгоняя"
+      },
+      "hi": {
+        "meaning": "आगे निकलना",
+        "base": "आगे निकलना",
+        "past": "आगे निकला",
+        "participle": "आगे निकला हुआ",
+        "third": "आगे निकलता है",
+        "ing": "आगे निकल रहा है"
+      },
+      "it": {
+        "meaning": "sorpassare",
+        "base": "sorpassare",
+        "past": "sorpassò",
+        "participle": "sorpassato",
+        "third": "sorpassa",
+        "ing": "sorpassando"
       }
     },
     "ipaUS": {
@@ -6798,6 +7954,22 @@
         "participle": "оплаченный",
         "third": "платит",
         "ing": "платя"
+      },
+      "hi": {
+        "meaning": "पैसे देना",
+        "base": "पैसे देना",
+        "past": "पैसे दिए",
+        "participle": "भुगतान किया हुआ",
+        "third": "पैसे देता है",
+        "ing": "पैसे दे रहा है"
+      },
+      "it": {
+        "meaning": "pagare",
+        "base": "pagare",
+        "past": "pagò",
+        "participle": "pagato",
+        "third": "paga",
+        "ing": "pagando"
       }
     },
     "ipaUS": {
@@ -6891,6 +8063,22 @@
         "third": "играет",
         "ing": "играя",
         "meaning": "играть"
+      },
+      "hi": {
+        "base": "खेलना",
+        "past": "खेला",
+        "participle": "खेला हुआ",
+        "third": "खेलता है",
+        "ing": "खेल रहा है",
+        "meaning": "खेलना"
+      },
+      "it": {
+        "base": "giocare",
+        "past": "giocò",
+        "participle": "giocato",
+        "third": "gioca",
+        "ing": "giocando",
+        "meaning": "giocare"
       }
     },
     "ipaUS": {
@@ -6984,6 +8172,22 @@
         "participle": "доказанный",
         "third": "доказывает",
         "ing": "доказывая"
+      },
+      "hi": {
+        "meaning": "साबित करना",
+        "base": "साबित करना",
+        "past": "साबित किया",
+        "participle": "साबित किया हुआ",
+        "third": "साबित करता है",
+        "ing": "साबित कर रहा है"
+      },
+      "it": {
+        "meaning": "dimostrare",
+        "base": "dimostrare",
+        "past": "dimostrò",
+        "participle": "dimostrato",
+        "third": "dimostra",
+        "ing": "dimostrando"
       }
     },
     "ipaUS": {
@@ -7077,6 +8281,22 @@
         "third": "кладёт",
         "ing": "кладя",
         "meaning": "класть что-то куда-то"
+      },
+      "hi": {
+        "base": "रखना",
+        "past": "रखा",
+        "participle": "रखा हुआ",
+        "third": "रखता है",
+        "ing": "रखते हुए",
+        "meaning": "किसी चीज़ को कहीं रखना"
+      },
+      "it": {
+        "base": "mettere",
+        "past": "ha messo",
+        "participle": "messo",
+        "third": "mette",
+        "ing": "mettendo",
+        "meaning": "mettere"
       }
     },
     "ipaUS": {
@@ -7170,6 +8390,22 @@
         "participle": "уволившийся",
         "third": "увольняется",
         "ing": "увольняясь"
+      },
+      "hi": {
+        "meaning": "छोड़ देना",
+        "base": "छोड़ना",
+        "past": "छोड़ा",
+        "participle": "छोड़ा हुआ",
+        "third": "छोड़ता है",
+        "ing": "छोड़ते हुए"
+      },
+      "it": {
+        "meaning": "smettere",
+        "base": "smettere",
+        "past": "ha smesso",
+        "participle": "smesso",
+        "third": "smette",
+        "ing": "smettendo"
       }
     },
     "ipaUS": {
@@ -7263,6 +8499,22 @@
         "participle": "прочитанный",
         "third": "читает",
         "ing": "читая"
+      },
+      "hi": {
+        "meaning": "लिखे हुए शब्द पढ़ना",
+        "base": "पढ़ना",
+        "past": "पढ़ा",
+        "participle": "पढ़ा हुआ",
+        "third": "पढ़ता है",
+        "ing": "पढ़ते हुए"
+      },
+      "it": {
+        "meaning": "leggere",
+        "base": "leggere",
+        "past": "ha letto",
+        "participle": "letto",
+        "third": "legge",
+        "ing": "leggendo"
       }
     },
     "ipaUS": {
@@ -7356,6 +8608,22 @@
         "participle": "сброшенный",
         "third": "сбрасывает",
         "ing": "сбрасывая"
+      },
+      "hi": {
+        "meaning": "फिर से सेट करना",
+        "base": "पुनः सेट करना",
+        "past": "फिर से सेट किया",
+        "participle": "फिर से सेट किया हुआ",
+        "third": "फिर से सेट करता है",
+        "ing": "फिर से सेट करते हुए"
+      },
+      "it": {
+        "meaning": "resettare",
+        "base": "resettare",
+        "past": "ha resettato",
+        "participle": "resettato",
+        "third": "resetta",
+        "ing": "resettando"
       }
     },
     "ipaUS": {
@@ -7449,6 +8717,22 @@
         "participle": "переписанный",
         "third": "переписывает",
         "ing": "переписывая"
+      },
+      "hi": {
+        "meaning": "फिर से लिखना",
+        "base": "फिर से लिखना",
+        "past": "फिर से लिखा",
+        "participle": "फिर से लिखा हुआ",
+        "third": "फिर से लिखता है",
+        "ing": "फिर से लिखते हुए"
+      },
+      "it": {
+        "meaning": "riscrivere",
+        "base": "riscrivere",
+        "past": "ha riscritto",
+        "participle": "riscritto",
+        "third": "riscrive",
+        "ing": "riscrivendo"
       }
     },
     "ipaUS": {
@@ -7542,6 +8826,22 @@
         "participle": "избавленный",
         "third": "избавляет",
         "ing": "избавляя"
+      },
+      "hi": {
+        "meaning": "किसी चीज़ से मुक्त करना",
+        "base": "मुक्त करना",
+        "past": "मुक्त किया",
+        "participle": "मुक्त किया हुआ",
+        "third": "मुक्त करता है",
+        "ing": "मुक्त करते हुए"
+      },
+      "it": {
+        "meaning": "liberare",
+        "base": "liberare",
+        "past": "ha liberato",
+        "participle": "liberato",
+        "third": "libera",
+        "ing": "liberando"
       }
     },
     "ipaUS": {
@@ -7635,6 +8935,22 @@
         "participle": "проехавший",
         "third": "едет верхом",
         "ing": "едущий верхом"
+      },
+      "hi": {
+        "meaning": "सवारी करना",
+        "base": "सवारी करना",
+        "past": "सवारी की",
+        "participle": "सवारी की हुई",
+        "third": "सवारी करता है",
+        "ing": "सवारी करते हुए"
+      },
+      "it": {
+        "meaning": "andare (in bici/a cavallo), cavalcare, montare",
+        "base": "andare",
+        "past": "è andato/a",
+        "participle": "andato/a",
+        "third": "va",
+        "ing": "andando"
       }
     },
     "ipaUS": {
@@ -7728,6 +9044,22 @@
         "participle": "прозвонивший",
         "third": "звонит",
         "ing": "звоня"
+      },
+      "hi": {
+        "meaning": "घंटी बजाना",
+        "base": "घंटी बजाना",
+        "past": "घंटी बजाई",
+        "participle": "घंटी बजाई हुई",
+        "third": "घंटी बजाता है",
+        "ing": "घंटी बजाते हुए"
+      },
+      "it": {
+        "meaning": "suonare (una campana)",
+        "base": "suonare",
+        "past": "ha suonato",
+        "participle": "suonato",
+        "third": "suona",
+        "ing": "suonando"
       }
     },
     "ipaUS": {
@@ -7821,6 +9153,22 @@
         "participle": "поднявшийся",
         "third": "встаёт",
         "ing": "вставая"
+      },
+      "hi": {
+        "meaning": "उठना",
+        "base": "उठना",
+        "past": "उठा",
+        "participle": "उठा हुआ",
+        "third": "उठता है",
+        "ing": "उठते हुए"
+      },
+      "it": {
+        "meaning": "alzarsi",
+        "base": "alzarsi",
+        "past": "si è alzato/a",
+        "participle": "alzato/a",
+        "third": "si alza",
+        "ing": "alzandosi"
       }
     },
     "ipaUS": {
@@ -7914,6 +9262,22 @@
         "third": "бежит",
         "ing": "бегая",
         "meaning": "быстро двигаться пешком"
+      },
+      "hi": {
+        "base": "दौड़ना",
+        "past": "दौड़ा",
+        "participle": "दौड़ा हुआ",
+        "third": "दौड़ता है",
+        "ing": "दौड़ते हुए",
+        "meaning": "दौड़ना"
+      },
+      "it": {
+        "base": "correre",
+        "past": "ha corso",
+        "participle": "corso",
+        "third": "corre",
+        "ing": "correndo",
+        "meaning": "correre"
       }
     },
     "ipaUS": {
@@ -8007,6 +9371,22 @@
         "participle": "сказанный",
         "third": "говорит",
         "ing": "говоря"
+      },
+      "hi": {
+        "meaning": "कहना",
+        "base": "कहना",
+        "past": "कहा",
+        "participle": "कहा हुआ",
+        "third": "कहता है",
+        "ing": "कहते हुए"
+      },
+      "it": {
+        "meaning": "dire",
+        "base": "dire",
+        "past": "ha detto",
+        "participle": "detto",
+        "third": "dice",
+        "ing": "dicendo"
       }
     },
     "ipaUS": {
@@ -8100,6 +9480,22 @@
         "third": "видит",
         "ing": "видя",
         "meaning": "замечать глазами"
+      },
+      "hi": {
+        "base": "देखना",
+        "past": "देखा",
+        "participle": "देखा हुआ",
+        "third": "देखता है",
+        "ing": "देखते हुए",
+        "meaning": "देखना"
+      },
+      "it": {
+        "base": "vedere",
+        "past": "ha visto",
+        "participle": "visto",
+        "third": "vede",
+        "ing": "vedendo",
+        "meaning": "vedere"
       }
     },
     "ipaUS": {
@@ -8193,6 +9589,22 @@
         "participle": "проданный",
         "third": "продаёт",
         "ing": "продавая"
+      },
+      "hi": {
+        "meaning": "बेचना",
+        "base": "बेचना",
+        "past": "बेचा",
+        "participle": "बेचा हुआ",
+        "third": "बेचता है",
+        "ing": "बेचते हुए"
+      },
+      "it": {
+        "meaning": "vendere",
+        "base": "vendere",
+        "past": "ha venduto",
+        "participle": "venduto",
+        "third": "vende",
+        "ing": "vendendo"
       }
     },
     "ipaUS": {
@@ -8286,6 +9698,22 @@
         "participle": "посланный",
         "third": "посылает",
         "ing": "посылая"
+      },
+      "hi": {
+        "meaning": "भेजना",
+        "base": "भेजना",
+        "past": "भेजा",
+        "participle": "भेजा हुआ",
+        "third": "भेजता है",
+        "ing": "भेजते हुए"
+      },
+      "it": {
+        "meaning": "inviare",
+        "base": "inviare",
+        "past": "ha inviato",
+        "participle": "inviato",
+        "third": "invia",
+        "ing": "inviando"
       }
     },
     "ipaUS": {
@@ -8379,6 +9807,22 @@
         "third": "накрывает",
         "ing": "накрывая",
         "meaning": "готовить или организовывать"
+      },
+      "hi": {
+        "base": "सजाना",
+        "past": "सजाया",
+        "participle": "सजाया हुआ",
+        "third": "सजाता है",
+        "ing": "सजाते हुए",
+        "meaning": "कुछ तैयार या व्यवस्थित करना"
+      },
+      "it": {
+        "base": "preparare",
+        "past": "ha preparato",
+        "participle": "preparato",
+        "third": "prepara",
+        "ing": "preparando",
+        "meaning": "preparare"
       }
     },
     "ipaUS": {
@@ -8472,6 +9916,22 @@
         "participle": "встряхнутый",
         "third": "трясёт",
         "ing": "тряся"
+      },
+      "hi": {
+        "meaning": "कुछ तेजी से ऊपर-नीचे या एक ओर से दूसरी ओर हिलाना",
+        "base": "हिलाना",
+        "past": "हिलाया",
+        "participle": "हिलाया हुआ",
+        "third": "हिलाता है",
+        "ing": "हिला रहा है"
+      },
+      "it": {
+        "meaning": "muovere qualcosa rapidamente su e giù o da una parte all'altra",
+        "base": "agitare",
+        "past": "agitò",
+        "participle": "agitato",
+        "third": "agita",
+        "ing": "agitando"
       }
     },
     "ipaUS": {
@@ -8565,6 +10025,22 @@
         "participle": "показанный",
         "third": "показывает",
         "ing": "показывая"
+      },
+      "hi": {
+        "meaning": "(कोई चीज़, फोटो आदि) किसी को दिखाना",
+        "base": "दिखाना",
+        "past": "दिखाया",
+        "participle": "दिखाया हुआ",
+        "third": "दिखाता है",
+        "ing": "दिखा रहा है"
+      },
+      "it": {
+        "meaning": "rendere (una foto, cosa) visibile a qualcuno",
+        "base": "mostrare",
+        "past": "mostrò",
+        "participle": "mostrato",
+        "third": "mostra",
+        "ing": "mostrando"
       }
     },
     "ipaUS": {
@@ -8658,6 +10134,22 @@
         "participle": "закрытый",
         "third": "закрывает",
         "ing": "закрывая"
+      },
+      "hi": {
+        "meaning": "कुछ बंद करना",
+        "base": "बंद करना",
+        "past": "बंद किया",
+        "participle": "बंद किया हुआ",
+        "third": "बंद करता है",
+        "ing": "बंद कर रहा है"
+      },
+      "it": {
+        "meaning": "chiudere qualcosa",
+        "base": "chiudere",
+        "past": "chiuse",
+        "participle": "chiuso",
+        "third": "chiude",
+        "ing": "chiudendo"
       }
     },
     "ipaUS": {
@@ -8751,6 +10243,22 @@
         "participle": "спетый",
         "third": "поёт",
         "ing": "поющий"
+      },
+      "hi": {
+        "meaning": "आवाज़ से सुर या गीत गाना",
+        "base": "गाना",
+        "past": "गाया",
+        "participle": "गाया हुआ",
+        "third": "गाता है",
+        "ing": "गा रहा है"
+      },
+      "it": {
+        "meaning": "produrre suoni musicali con la voce",
+        "base": "cantare",
+        "past": "cantò",
+        "participle": "cantato",
+        "third": "canta",
+        "ing": "cantando"
       }
     },
     "ipaUS": {
@@ -8844,6 +10352,22 @@
         "participle": "утонувший",
         "third": "тонет",
         "ing": "тонущий"
+      },
+      "hi": {
+        "meaning": "तरल के नीचे डूब जाना",
+        "base": "डूबना",
+        "past": "डूब गया",
+        "participle": "डूबा हुआ",
+        "third": "डूबता है",
+        "ing": "डूब रहा है"
+      },
+      "it": {
+        "meaning": "andare sotto la superficie di un liquido",
+        "base": "affondare",
+        "past": "affondò",
+        "participle": "affondato",
+        "third": "affonda",
+        "ing": "affondando"
       }
     },
     "ipaUS": {
@@ -8937,6 +10461,22 @@
         "participle": "сидевший",
         "third": "сидит",
         "ing": "сидящий"
+      },
+      "hi": {
+        "meaning": "बैठना",
+        "base": "बैठना",
+        "past": "बैठा",
+        "participle": "बैठा हुआ",
+        "third": "बैठता है",
+        "ing": "बैठ रहा है"
+      },
+      "it": {
+        "meaning": "restare seduti con il corpo appoggiato sui glutei",
+        "base": "sedersi",
+        "past": "si sedette",
+        "participle": "seduto",
+        "third": "si siede",
+        "ing": "sedendosi"
       }
     },
     "ipaUS": {
@@ -9030,6 +10570,22 @@
         "participle": "спавший",
         "third": "спит",
         "ing": "спящий"
+      },
+      "hi": {
+        "meaning": "नींद की अवस्था में होना",
+        "base": "सोना",
+        "past": "सोया",
+        "participle": "सोया हुआ",
+        "third": "सोता है",
+        "ing": "सो रहा है"
+      },
+      "it": {
+        "meaning": "essere in stato di riposo con perdita di coscienza",
+        "base": "dormire",
+        "past": "dormì",
+        "participle": "dormito",
+        "third": "dorme",
+        "ing": "dormendo"
       }
     },
     "ipaUS": {
@@ -9123,6 +10679,22 @@
         "participle": "нюханный",
         "third": "нюхает",
         "ing": "нюхающий"
+      },
+      "hi": {
+        "meaning": "नाक से सुगंध महसूस करना",
+        "base": "सूंघना",
+        "past": "सूंघा",
+        "participle": "सूंघा हुआ",
+        "third": "सूंघता है",
+        "ing": "सूंघ रहा है"
+      },
+      "it": {
+        "meaning": "percepire un odore con il naso",
+        "base": "annusare",
+        "past": "annusò",
+        "participle": "annusato",
+        "third": "annusa",
+        "ing": "annusando"
       }
     },
     "ipaUS": {
@@ -9216,6 +10788,22 @@
         "participle": "шедший (о снеге)",
         "third": "идёт (о снеге)",
         "ing": "идущий (о снеге)"
+      },
+      "hi": {
+        "meaning": "बर्फ गिरना (मौसम)",
+        "base": "बर्फ गिरना",
+        "past": "बर्फ गिरी",
+        "participle": "बर्फ गिरी है",
+        "third": "बर्फ गिरती है",
+        "ing": "बर्फ गिर रही है"
+      },
+      "it": {
+        "meaning": "scendere di neve",
+        "base": "nevicare",
+        "past": "nevicò",
+        "participle": "nevicato",
+        "third": "nevica",
+        "ing": "nevicando"
       }
     },
     "ipaUS": {
@@ -9309,6 +10897,22 @@
         "participle": "посеянный",
         "third": "сеет",
         "ing": "сеяющий"
+      },
+      "hi": {
+        "meaning": "मिट्टी में बीज बोना",
+        "base": "बीज बोना",
+        "past": "बीज बोया",
+        "participle": "बोया हुआ",
+        "third": "बीज बोता है",
+        "ing": "बीज बो रहा है"
+      },
+      "it": {
+        "meaning": "piantare semi nella terra",
+        "base": "seminare",
+        "past": "seminò",
+        "participle": "seminato",
+        "third": "semina",
+        "ing": "seminando"
       }
     },
     "ipaUS": {
@@ -9402,6 +11006,22 @@
         "third": "говорит",
         "ing": "говоря",
         "meaning": "общаться с помощью слов"
+      },
+      "hi": {
+        "base": "बोलना",
+        "past": "बोला",
+        "participle": "बोला हुआ",
+        "third": "बोलता है",
+        "ing": "बोल रहा है",
+        "meaning": "शब्दों का उपयोग करके बात करना"
+      },
+      "it": {
+        "base": "parlare",
+        "past": "parlò",
+        "participle": "parlato",
+        "third": "parla",
+        "ing": "parlando",
+        "meaning": "comunicare con le parole"
       }
     },
     "ipaUS": {
@@ -9495,6 +11115,22 @@
         "participle": "произнесённый по буквам",
         "third": "произносит по буквам",
         "ing": "произнося по буквам"
+      },
+      "hi": {
+        "meaning": "शब्द के अक्षरों को क्रम से कहना या लिखना",
+        "base": "हिज्जे करना",
+        "past": "हिज्जे किए",
+        "participle": "हिज्जे किए हुए",
+        "third": "हिज्जे करता है",
+        "ing": "हिज्जे कर रहा है"
+      },
+      "it": {
+        "meaning": "pronunciare o scrivere le lettere di una parola in sequenza",
+        "base": "compitare",
+        "past": "compitò",
+        "participle": "compitato",
+        "third": "compita",
+        "ing": "compitando"
       }
     },
     "ipaUS": {
@@ -9588,6 +11224,22 @@
         "participle": "проведённый",
         "third": "проводит",
         "ing": "проводя"
+      },
+      "hi": {
+        "meaning": "किसी उद्देश्य के लिए समय बिताना",
+        "base": "समय बिताना",
+        "past": "समय बिताया",
+        "participle": "समय बिताया हुआ",
+        "third": "समय बिताता है",
+        "ing": "समय बिता रहा है"
+      },
+      "it": {
+        "meaning": "usare il tempo per uno scopo",
+        "base": "passare",
+        "past": "passò",
+        "participle": "passato",
+        "third": "passa",
+        "ing": "passando"
       }
     },
     "ipaUS": {
@@ -9681,6 +11333,22 @@
         "participle": "разделённый",
         "third": "разделяет",
         "ing": "разделяя"
+      },
+      "hi": {
+        "meaning": "भागों में बाँटना",
+        "base": "बाँटना",
+        "past": "बाँटा",
+        "participle": "बाँटा हुआ",
+        "third": "बाँटता है",
+        "ing": "बाँट रहा है"
+      },
+      "it": {
+        "meaning": "dividere in parti",
+        "base": "dividere",
+        "past": "divise",
+        "participle": "diviso",
+        "third": "divide",
+        "ing": "dividendo"
       }
     },
     "ipaUS": {
@@ -9774,6 +11442,22 @@
         "participle": "испорченный",
         "third": "портит",
         "ing": "портящий"
+      },
+      "hi": {
+        "meaning": "खराब या बर्बाद कर देना",
+        "base": "बिगाड़ना",
+        "past": "बिगाड़ा",
+        "participle": "बिगाड़ा हुआ",
+        "third": "बिगाड़ता है",
+        "ing": "बिगाड़ रहा है"
+      },
+      "it": {
+        "meaning": "rovinare o guastare",
+        "base": "rovinare",
+        "past": "rovinò",
+        "participle": "rovinato",
+        "third": "rovina",
+        "ing": "rovinando"
       }
     },
     "ipaUS": {
@@ -9867,6 +11551,22 @@
         "participle": "расстеленный",
         "third": "расстилает",
         "ing": "расстилая"
+      },
+      "hi": {
+        "meaning": "सतह पर फैलाना",
+        "base": "फैलाना",
+        "past": "फैलाया",
+        "participle": "फैलाया हुआ",
+        "third": "फैलाता है",
+        "ing": "फैला रहा है"
+      },
+      "it": {
+        "meaning": "stendere",
+        "base": "stendere",
+        "past": "ha steso",
+        "participle": "steso",
+        "third": "stende",
+        "ing": "stendendo"
       }
     },
     "ipaUS": {
@@ -9960,6 +11660,22 @@
         "participle": "стоявший",
         "third": "стоит",
         "ing": "стоя"
+      },
+      "hi": {
+        "meaning": "खड़े होना",
+        "base": "खड़ा होना",
+        "past": "खड़ा था",
+        "participle": "खड़ा रहा",
+        "third": "खड़ा होता है",
+        "ing": "खड़ा है"
+      },
+      "it": {
+        "meaning": "stare in piedi",
+        "base": "stare in piedi",
+        "past": "è stato in piedi",
+        "participle": "stato in piedi",
+        "third": "sta in piedi",
+        "ing": "stando in piedi"
       }
     },
     "ipaUS": {
@@ -10053,6 +11769,22 @@
         "participle": "украденный",
         "third": "крадёт",
         "ing": "крадя"
+      },
+      "hi": {
+        "meaning": "चोरी करना",
+        "base": "चोरी करना",
+        "past": "चुरा लिया",
+        "participle": "चुराया हुआ",
+        "third": "चोरी करता है",
+        "ing": "चोरी कर रहा है"
+      },
+      "it": {
+        "meaning": "rubare",
+        "base": "rubare",
+        "past": "ha rubato",
+        "participle": "rubato",
+        "third": "ruba",
+        "ing": "rubando"
       }
     },
     "ipaUS": {
@@ -10146,6 +11878,22 @@
         "participle": "приклеенный",
         "third": "приклеивает",
         "ing": "приклеивая"
+      },
+      "hi": {
+        "meaning": "चिपकाना",
+        "base": "चिपकाना",
+        "past": "चिपकाया",
+        "participle": "चिपकाया हुआ",
+        "third": "चिपकाता है",
+        "ing": "चिपका रहा है"
+      },
+      "it": {
+        "meaning": "incollare",
+        "base": "incollare",
+        "past": "ha incollato",
+        "participle": "incollato",
+        "third": "incolla",
+        "ing": "incollando"
       }
     },
     "ipaUS": {
@@ -10239,6 +11987,22 @@
         "third": "изучает",
         "ing": "изучающий",
         "meaning": "изучать"
+      },
+      "hi": {
+        "base": "पढ़ना",
+        "past": "पढ़ा",
+        "participle": "पढ़ा हुआ",
+        "third": "पढ़ता है",
+        "ing": "पढ़ रहा है",
+        "meaning": "पढ़ाई करना"
+      },
+      "it": {
+        "base": "studiare",
+        "past": "ha studiato",
+        "participle": "studiato",
+        "third": "studia",
+        "ing": "studiando",
+        "meaning": "studiare"
       }
     },
     "ipaUS": {
@@ -10332,6 +12096,22 @@
         "participle": "подметённый",
         "third": "подметает",
         "ing": "подметая"
+      },
+      "hi": {
+        "meaning": "झाड़ू लगाना",
+        "base": "झाड़ू लगाना",
+        "past": "झाड़ू लगाया",
+        "participle": "झाड़ू लगाया हुआ",
+        "third": "झाड़ू लगाता है",
+        "ing": "झाड़ू लगा रहा है"
+      },
+      "it": {
+        "meaning": "spazzare",
+        "base": "spazzare",
+        "past": "ha spazzato",
+        "participle": "spazzato",
+        "third": "spazza",
+        "ing": "spazzando"
       }
     },
     "ipaUS": {
@@ -10425,6 +12205,22 @@
         "participle": "плывший",
         "third": "плавает",
         "ing": "плавающий"
+      },
+      "hi": {
+        "meaning": "तैरना",
+        "base": "तैरना",
+        "past": "तैरा",
+        "participle": "तैरा हुआ",
+        "third": "तैरता है",
+        "ing": "तैर रहा है"
+      },
+      "it": {
+        "meaning": "nuotare",
+        "base": "nuotare",
+        "past": "ha nuotato",
+        "participle": "nuotato",
+        "third": "nuota",
+        "ing": "nuotando"
       }
     },
     "ipaUS": {
@@ -10518,6 +12314,22 @@
         "third": "делает перерыв",
         "ing": "делая перерыв",
         "meaning": "делать перерыв"
+      },
+      "hi": {
+        "base": "आराम करना",
+        "past": "आराम किया",
+        "participle": "आराम किया हुआ",
+        "third": "आराम करता है",
+        "ing": "आराम कर रहा है",
+        "meaning": "आराम करना"
+      },
+      "it": {
+        "base": "fare una pausa",
+        "past": "ha fatto una pausa",
+        "participle": "fatto una pausa",
+        "third": "fa una pausa",
+        "ing": "facendo una pausa",
+        "meaning": "fare una pausa"
       }
     },
     "ipaUS": {
@@ -10611,6 +12423,22 @@
         "third": "учит, преподаёт",
         "ing": "учащий, преподающий",
         "meaning": "учить, преподавать"
+      },
+      "hi": {
+        "base": "सिखाना",
+        "past": "सिखाया",
+        "participle": "सिखाया हुआ",
+        "third": "सिखाता है",
+        "ing": "सिखा रहा है",
+        "meaning": "सिखाना"
+      },
+      "it": {
+        "base": "insegnare",
+        "past": "ha insegnato",
+        "participle": "insegnato",
+        "third": "insegna",
+        "ing": "insegnando",
+        "meaning": "insegnare"
       }
     },
     "ipaUS": {
@@ -10704,6 +12532,22 @@
         "participle": "порванный",
         "third": "рвёт",
         "ing": "рвущий"
+      },
+      "hi": {
+        "meaning": "फाड़ना",
+        "base": "फाड़ना",
+        "past": "फाड़ा",
+        "participle": "फाड़ा हुआ",
+        "third": "फाड़ता है",
+        "ing": "फाड़ रहा है"
+      },
+      "it": {
+        "meaning": "strappare",
+        "base": "strappare",
+        "past": "ha strappato",
+        "participle": "strappato",
+        "third": "strappa",
+        "ing": "strappando"
       }
     },
     "ipaUS": {
@@ -10797,6 +12641,22 @@
         "participle": "рассказанный",
         "third": "рассказывает",
         "ing": "рассказывая"
+      },
+      "hi": {
+        "meaning": "बताना",
+        "base": "बताना",
+        "past": "बताया",
+        "participle": "बताया हुआ",
+        "third": "बताता है",
+        "ing": "बता रहा है"
+      },
+      "it": {
+        "meaning": "raccontare",
+        "base": "raccontare",
+        "past": "ha raccontato",
+        "participle": "raccontato",
+        "third": "racconta",
+        "ing": "raccontando"
       }
     },
     "ipaUS": {
@@ -10890,6 +12750,22 @@
         "third": "думает",
         "ing": "думая",
         "meaning": "думать"
+      },
+      "hi": {
+        "base": "सोचना",
+        "past": "सोचा",
+        "participle": "सोचा हुआ",
+        "third": "सोचता है",
+        "ing": "सोच रहा है",
+        "meaning": "सोचना"
+      },
+      "it": {
+        "base": "pensare",
+        "past": "ha pensato",
+        "participle": "pensato",
+        "third": "pensa",
+        "ing": "pensando",
+        "meaning": "pensare"
       }
     },
     "ipaUS": {
@@ -10983,6 +12859,22 @@
         "participle": "брошенный",
         "third": "бросает",
         "ing": "бросая"
+      },
+      "hi": {
+        "meaning": "फेंकना",
+        "base": "फेंकना",
+        "past": "फेंका",
+        "participle": "फेंका हुआ",
+        "third": "फेंकता है",
+        "ing": "फेंक रहा है"
+      },
+      "it": {
+        "meaning": "lanciare",
+        "base": "lanciare",
+        "past": "ha lanciato",
+        "participle": "lanciato",
+        "third": "lancia",
+        "ing": "lanciando"
       }
     },
     "ipaUS": {
@@ -11076,6 +12968,22 @@
         "participle": "толкнувший",
         "third": "толкает",
         "ing": "толкая"
+      },
+      "hi": {
+        "meaning": "धक्का देना",
+        "base": "धक्का देना",
+        "past": "धक्का दिया",
+        "participle": "धक्का दिया हुआ",
+        "third": "धक्का देता है",
+        "ing": "धक्का दे रहा है"
+      },
+      "it": {
+        "meaning": "spingere con forza",
+        "base": "spingere con forza",
+        "past": "ha spinto con forza",
+        "participle": "spinto con forza",
+        "third": "spinge con forza",
+        "ing": "spingendo con forza"
       }
     },
     "ipaUS": {
@@ -11169,6 +13077,22 @@
         "participle": "понятый",
         "third": "понимает",
         "ing": "понимая"
+      },
+      "hi": {
+        "meaning": "समझना",
+        "base": "समझना",
+        "past": "समझा",
+        "participle": "समझा हुआ",
+        "third": "समझता है",
+        "ing": "समझ रहा है"
+      },
+      "it": {
+        "meaning": "capire",
+        "base": "capire",
+        "past": "ha capito",
+        "participle": "capito",
+        "third": "capisce",
+        "ing": "capendo"
       }
     },
     "ipaUS": {
@@ -11262,6 +13186,22 @@
         "participle": "взявшийся",
         "third": "берется",
         "ing": "берущийся"
+      },
+      "hi": {
+        "meaning": "किसी काम का ज़िम्मा लेना",
+        "base": "ज़िम्मा लेना",
+        "past": "ज़िम्मा लिया",
+        "participle": "ज़िम्मा लिया हुआ",
+        "third": "ज़िम्मा लेता है",
+        "ing": "ज़िम्मा ले रहा है"
+      },
+      "it": {
+        "meaning": "intraprendere",
+        "base": "intraprendere",
+        "past": "intraprese",
+        "participle": "intrapreso",
+        "third": "intraprende",
+        "ing": "intraprendendo"
       }
     },
     "ipaUS": {
@@ -11355,6 +13295,22 @@
         "participle": "расстроенный",
         "third": "расстраивает",
         "ing": "расстраивающий"
+      },
+      "hi": {
+        "meaning": "भावनात्मक रूप से विचलित करना",
+        "base": "परेशान करना",
+        "past": "परेशान किया",
+        "participle": "परेशान किया गया",
+        "third": "परेशान करता है",
+        "ing": "परेशान कर रहा है"
+      },
+      "it": {
+        "meaning": "turbare",
+        "base": "turbare",
+        "past": "turbò",
+        "participle": "turbato",
+        "third": "turba",
+        "ing": "turbando"
       }
     },
     "ipaUS": {
@@ -11448,6 +13404,22 @@
         "participle": "проснувшийся",
         "third": "просыпается",
         "ing": "просыпающийся"
+      },
+      "hi": {
+        "meaning": "नींद से जागना",
+        "base": "जागना",
+        "past": "जागा",
+        "participle": "जागा हुआ",
+        "third": "जागता है",
+        "ing": "जाग रहा है"
+      },
+      "it": {
+        "meaning": "svegliarsi",
+        "base": "svegliarsi",
+        "past": "si svegliò",
+        "participle": "svegliato",
+        "third": "si sveglia",
+        "ing": "svegliandosi"
       }
     },
     "ipaUS": {
@@ -11541,6 +13513,22 @@
         "participle": "ношенный",
         "third": "носит",
         "ing": "носящий"
+      },
+      "hi": {
+        "meaning": "कपड़े पहनना",
+        "base": "पहनना",
+        "past": "पहना",
+        "participle": "पहना हुआ",
+        "third": "पहनता है",
+        "ing": "पहने हुए है"
+      },
+      "it": {
+        "meaning": "indossare",
+        "base": "indossare",
+        "past": "indossò",
+        "participle": "indossato",
+        "third": "indossa",
+        "ing": "indossando"
       }
     },
     "ipaUS": {
@@ -11634,6 +13622,22 @@
         "participle": "плакавший",
         "third": "плачет",
         "ing": "плачущий"
+      },
+      "hi": {
+        "meaning": "आँसू बहाना",
+        "base": "रोना",
+        "past": "रोया",
+        "participle": "रोया हुआ",
+        "third": "रोता है",
+        "ing": "रो रहा है"
+      },
+      "it": {
+        "meaning": "piangere",
+        "base": "piangere",
+        "past": "pianse",
+        "participle": "pianto",
+        "third": "piange",
+        "ing": "piangendo"
       }
     },
     "ipaUS": {
@@ -11727,6 +13731,22 @@
         "participle": "моченный",
         "third": "мочит",
         "ing": "мочащий"
+      },
+      "hi": {
+        "meaning": "गीला करना",
+        "base": "गीला करना",
+        "past": "गीला किया",
+        "participle": "गीला किया गया",
+        "third": "गीला करता है",
+        "ing": "गीला कर रहा है"
+      },
+      "it": {
+        "meaning": "bagnare",
+        "base": "bagnare",
+        "past": "bagnò",
+        "participle": "bagnato",
+        "third": "bagna",
+        "ing": "bagnando"
       }
     },
     "ipaUS": {
@@ -11820,6 +13840,22 @@
         "participle": "выигранный",
         "third": "выигрывает",
         "ing": "выигрывающий"
+      },
+      "hi": {
+        "meaning": "जीतना",
+        "base": "जीतना",
+        "past": "जीता",
+        "participle": "जीता हुआ",
+        "third": "जीतता है",
+        "ing": "जीत रहा है"
+      },
+      "it": {
+        "meaning": "vincere",
+        "base": "vincere",
+        "past": "vinse",
+        "participle": "vinto",
+        "third": "vince",
+        "ing": "vincendo"
       }
     },
     "ipaUS": {
@@ -11913,6 +13949,22 @@
         "participle": "снятый",
         "third": "снимает",
         "ing": "снимающий"
+      },
+      "hi": {
+        "meaning": "निकालना",
+        "base": "निकालना",
+        "past": "निकाला",
+        "participle": "निकाला गया",
+        "third": "निकालता है",
+        "ing": "निकाल रहा है"
+      },
+      "it": {
+        "meaning": "ritirare",
+        "base": "ritirare",
+        "past": "ritirò",
+        "participle": "ritirato",
+        "third": "ritira",
+        "ing": "ritirando"
       }
     },
     "ipaUS": {
@@ -12006,6 +14058,22 @@
         "third": "работает",
         "ing": "работающий",
         "meaning": "делать работу или задание"
+      },
+      "hi": {
+        "base": "काम करना",
+        "past": "काम किया",
+        "participle": "काम किया गया",
+        "third": "काम करता है",
+        "ing": "काम कर रहा है",
+        "meaning": "काम करना"
+      },
+      "it": {
+        "base": "lavorare",
+        "past": "lavorò",
+        "participle": "lavorato",
+        "third": "lavora",
+        "ing": "lavorando",
+        "meaning": "lavorare"
       }
     },
     "ipaUS": {
@@ -12099,6 +14167,22 @@
         "third": "пишет",
         "ing": "пишущий",
         "meaning": "записывать слова в письменной форме"
+      },
+      "hi": {
+        "base": "लिखना",
+        "past": "लिखा",
+        "participle": "लिखा हुआ",
+        "third": "लिखता है",
+        "ing": "लिख रहा है",
+        "meaning": "लिखना"
+      },
+      "it": {
+        "base": "scrivere",
+        "past": "scrisse",
+        "participle": "scritto",
+        "third": "scrive",
+        "ing": "scrivendo",
+        "meaning": "scrivere"
       }
     },
     "ipaUS": {

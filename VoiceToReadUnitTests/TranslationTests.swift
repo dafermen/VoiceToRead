@@ -647,7 +647,7 @@ private final class FakeTranslationSpeechOutput: TranslationSpeechOutput {
 extension TranslationTests {
     func testAdditionalAppleLanguagesRoundTripSavedTextAndExportSuffixes() throws {
         let source = [ReviewParagraph(id: UUID(), text: "Hello")]
-        for (language, text) in [(CaptureLanguage.german, "Guten Tag"), (.dutch, "Goedendag"), (.russian, "Здравствуйте")] {
+        for (language, text) in [(CaptureLanguage.german, "Guten Tag"), (.dutch, "Goedendag"), (.russian, "Здравствуйте"), (.italian, "Buongiorno"), (.hindi, "नमस्ते। आप कैसे हैं?")] {
             let generated = [ReviewParagraph(id: source[0].id, text: text)]
             let snapshot = TranslationSnapshot(source: source, generated: generated,
                 sourceLocale: CaptureLanguage.english.rawValue, targetLocale: language.rawValue)
@@ -657,6 +657,14 @@ extension TranslationTests {
             XCTAssertEqual(reopened.paragraphs(mode: language.mode), generated)
             XCTAssertEqual(reopened.fileSuffix(mode: language.mode), language.code)
             XCTAssertEqual(reopened.fileSuffix(mode: .both), "en-" + language.code)
+            let timing = [source[0].id.uuidString: CaptionTiming(start: 1, end: 5, words: [])]
+            let cues = TranslatedSubtitles.cues(snapshot: reopened, timings: timing, mode: language.mode)
+            XCTAssertEqual(cues.map(\.text).joined(), text)
+            for format in [SubtitleFormat.srt, .vtt] {
+                let rendered = SubtitleExport.render(cues, format: format)
+                XCTAssertTrue(rendered.contains(text))
+                XCTAssertEqual(String(data: Data(rendered.utf8), encoding: .utf8), rendered)
+            }
             let reversed = TranslationSnapshot(source: generated, generated: source,
                 sourceLocale: language.rawValue, targetLocale: CaptureLanguage.english.rawValue)
             try reversed.validate()

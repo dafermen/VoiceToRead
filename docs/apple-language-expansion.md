@@ -2,6 +2,8 @@
 
 > Corrección 2026-11-21: [instalación, dictado local y reservas de modelos](speech-preparation-and-language-swap.md). El camino de compatibilidad de esta entrega se amplía con DictationTranscriber antes del adaptador antiguo.
 
+> Ampliación 2026-12-04: [italiano e hindi](italian-hindi-languages.md). Este documento conserva la evidencia de la entrega anterior.
+
 ## Alcance
 
 Se amplían los idiomas de contenido de seis a nueve: inglés, español, francés,

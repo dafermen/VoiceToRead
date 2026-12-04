@@ -3,11 +3,12 @@
 from pathlib import Path
 import argparse
 import json
+import re
 import sys
 import urllib.error
 import urllib.request
 
-LANGUAGES = {"de": "German", "nl": "Dutch", "ru": "Russian"}
+LANGUAGES = {"de": "German", "nl": "Dutch", "ru": "Russian", "it": "Italian", "hi": "Hindi (Devanagari)"}
 
 
 def main():
@@ -32,15 +33,22 @@ def main():
                 sys.exit("Missing local development key.")
         for offset in range(0, len(missing), 15):
             batch = missing[offset:offset + 15]
-            strings = {verb["base"] + "|" + field: value for verb in batch
-                       for field, value in verb["translations"]["en"].items()}
+            # Give actual English forms, not the explanatory placeholders used by the
+            # English UI glosses ("past of ..."). Preserve all existing locale data.
+            strings = {}
+            for verb in batch:
+                forms = {"meaning": verb["meaningEn"], "base": verb["base"], "past": verb["past"],
+                         "participle": verb["participle"], "third": verb["thirdPerson"], "ing": verb["ing"]}
+                if verb["base"] == "be":
+                    forms.update({"past-was": "was (I / he / she / it)", "past-were": "were (you / we / they)"})
+                strings.update({verb["base"] + "|" + field: value for field, value in forms.items()})
             senses = [{field: verb[field] for field in ("base", "meaningEn", "meaningEs", "complement")}
                       for verb in batch]
             schema = {"type": "object", "properties": {field: {"type": "string"} for field in strings},
                       "required": list(strings), "additionalProperties": False}
             payload = {"model": "gpt-4.1", "input": [
-                {"role": "system", "content": "Translate educational English-verb glosses into " + LANGUAGES[locale] +
-                 ". Preserve each sense and distinguish tense/form where natural. Return concise natural learner-facing equivalents, not explanations or English placeholders. All forms must match the contextual sense, e.g. grow vegetables means cultivate. Keep all keys. Editorial review is required before publishing generated content. For be, preserve both existence and state meanings. Context: " + json.dumps(senses, ensure_ascii=False)},
+                {"role": "system", "content": "Translate educational English-verb glosses into " + LANGUAGES[locale] + (". Use Devanagari script, without romanization" if locale == "hi" else "") +
+                 ". Preserve each sense and distinguish tense/form where natural. Return concise natural learner-facing equivalents, not explanations or English placeholders. All forms must match the contextual sense, e.g. grow vegetables means cultivate. Use only the requested target language for all returned values. Translate every requested form, not descriptions like past of. The base and meaning should be natural infinitive equivalents; third is present third-person singular; past is a correct past form; participle and ing should be natural equivalents appropriate to the same sense. Where gender is necessary, give concise standard forms or masculine/feminine alternatives, without inventing a future tense. Do not mechanically copy English words. Keep all keys. Editorial review is required before publishing generated content. For be, preserve both existence and state meanings. Context: " + json.dumps(senses, ensure_ascii=False)},
                 {"role": "user", "content": json.dumps(strings, ensure_ascii=False)}],
                 "text": {"format": {"type": "json_schema", "name": "verb_glosses", "strict": True, "schema": schema}}}
             request = urllib.request.Request("https://api.openai.com/v1/responses",
@@ -58,6 +66,10 @@ def main():
             translated = json.loads(text)
             if set(translated) != set(strings) or not all(isinstance(value, str) and value.strip() for value in translated.values()):
                 sys.exit("Incomplete verb gloss response; existing glosses retained.")
+            if locale == "it" and any(re.search(r"[\u0900-\u097f]", value) for value in translated.values()):
+                sys.exit("Unexpected script in Italian response; existing glosses retained.")
+            if locale == "hi" and any(not re.search(r"[\u0900-\u097f]", value) or re.search(r"[A-Za-z]", value) for value in translated.values()):
+                sys.exit("Unexpected script in Hindi response; existing glosses retained.")
             for verb in batch:
                 verb["translations"][locale] = {field: translated[verb["base"] + "|" + field].strip()
                                                  for field in verb["translations"]["en"]}

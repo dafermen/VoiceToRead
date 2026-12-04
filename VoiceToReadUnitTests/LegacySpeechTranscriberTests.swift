@@ -322,7 +322,7 @@ private final class LanguageRoutingSpeech: SpeechTranscribing {
 
 
 extension LegacySpeechTranscriberTests {
-    func testOldReservationsMakeRoomForAllNineLanguagesWithoutAccumulatingSlots() async throws {
+    func testOldReservationsMakeRoomForAllAvailableLanguagesWithoutAccumulatingSlots() async throws {
         let inventory = ReservationInventory(limit: 2, reserved: ["en-US", "es-ES"])
         let manager = SpeechAssetReservationManager(inventory: inventory)
         for language in CaptureLanguage.allCases {

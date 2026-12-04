@@ -13,7 +13,7 @@ for v in data:
     assert set(v['ipaUS'])==ipa_keys
     assert all(t.startswith('/') and t.endswith('/') and len(t)>2 and '�' not in t for t in v['ipaUS'].values())
 
-    assert set(v['translations'])=={'en','es','fr','ko','ja','zh-Hans','de','nl','ru'}
+    assert set(v['translations'])=={'en','es','fr','ko','ja','zh-Hans','de','nl','ru','it','hi'}
     for lang,glosses in v['translations'].items():
         expected={'base','past','participle','third','ing','meaning'} | ({'past-was','past-were'} if v['base']=='be' else set())
         assert set(glosses)==expected,(v['base'],lang)
@@ -34,6 +34,17 @@ assert by['reset']['translations']['nl']['past']=='resette'
 assert by['undertake']['translations']['de']['participle']=='unternommen'
 assert by['broadcast']['translations']['nl']['past']=='zond uit'
 assert all(not re.search('[A-Za-z]', gloss) for v in data for gloss in v['translations']['ru'].values())
+# Italian/Hindi must never be silently swapped or left in English.
+assert all(not re.search('[\u0900-\u097f]', gloss) and re.search('[A-Za-zÀ-ÿ]', gloss)
+           for v in data for gloss in v['translations']['it'].values())
+assert all(re.search('[\u0900-\u097f]', gloss) and not re.search('[A-Za-z]', gloss)
+           for v in data for gloss in v['translations']['hi'].values())
+assert by['grow']['translations']['it']['base']=='coltivare'
+assert by['freeze']['translations']['it']['base']=='congelare'
+assert by['wear']['translations']['hi']['third']=='पहनता है'
+assert by['lose']['translations']['hi']['third']=='हारता है'
+assert by['know']['translations']['hi']['past']=='जानता था / जानती थी'
+assert by['undertake']['translations']['hi']['base']=='ज़िम्मा लेना'
 assert by['become']['ipaUS']['base']=='/bɪˈkʌm/'
 assert by['do']['ipaUS']['third']=='/dʌz/'
 assert by['work']['ipaUS']['past']=='/wɝːkt/'
@@ -69,6 +80,6 @@ for path in ['VoiceToRead/Models/VerbConjugation.swift','VoiceToRead/UI/VerbRefe
     assert not re.search(r'\b(URLSession|AVAudioRecorder|SFSpeechRecognizer)\b',source)
 hub=(r/'VoiceToRead/UI/EnglishTrainingView.swift').read_text(encoding='utf-8')
 assert hub.index('trainingVerbsEntry')>hub.index('trainingPodcastsEntry')
-print('PASS: 130 complete unique verbs, all 125 distinct workbook verbs covered; nine translation languages and IPA for every displayed form; pattern coverage',patterns)
+print('PASS: 130 complete unique verbs, all 125 distinct workbook verbs covered; eleven translation languages and IPA for every displayed form; pattern coverage',patterns)
 print('PASS: catalog registration, Training entry order, Swift delimiters and no recording/network APIs.')
 print('Native Swift compilation and XCTest remain pending on macOS.')

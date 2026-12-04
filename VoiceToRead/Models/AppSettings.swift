@@ -16,12 +16,12 @@ enum AppAppearance: String, CaseIterable, Equatable, Hashable, Sendable {
 
 /// Persist a stable locale; unknown/older preferences retain English as the default.
 enum CaptureLanguage: String, CaseIterable, Sendable, Codable {
-    case english = "en-US", spanish = "es-ES", french = "fr-FR", korean = "ko-KR", japanese = "ja-JP", chinese = "zh-CN", german = "de-DE", dutch = "nl-NL", russian = "ru-RU"
+    case english = "en-US", spanish = "es-ES", french = "fr-FR", korean = "ko-KR", japanese = "ja-JP", chinese = "zh-CN", german = "de-DE", dutch = "nl-NL", russian = "ru-RU", italian = "it-IT", hindi = "hi-IN"
     var name: String {
-        switch self { case .english: "English"; case .spanish: "Español"; case .french: "Français"; case .korean: "한국어"; case .japanese: "日本語"; case .chinese: "简体中文"; case .german: "Deutsch"; case .dutch: "Nederlands"; case .russian: "Русский" }
+        switch self { case .english: "English"; case .spanish: "Español"; case .french: "Français"; case .korean: "한국어"; case .japanese: "日本語"; case .chinese: "简体中文"; case .german: "Deutsch"; case .dutch: "Nederlands"; case .russian: "Русский"; case .italian: "Italiano"; case .hindi: "हिन्दी" }
     }
     var pickerLabel: LocalizedStringKey {
-        switch self { case .english: "English"; case .spanish: "Spanish · Español"; case .french: "French · Français"; case .korean: "Korean · 한국어"; case .japanese: "Japanese · 日本語"; case .chinese: "Mandarin · 简体中文"; case .german: "German · Deutsch"; case .dutch: "Dutch · Nederlands"; case .russian: "Russian · Русский" }
+        switch self { case .english: "English"; case .spanish: "Spanish · Español"; case .french: "French · Français"; case .korean: "Korean · 한국어"; case .japanese: "Japanese · 日本語"; case .chinese: "Mandarin · 简体中文"; case .german: "German · Deutsch"; case .dutch: "Dutch · Nederlands"; case .russian: "Russian · Русский"; case .italian: "Italian · Italiano"; case .hindi: "Hindi · हिन्दी" }
     }
     /// Participant-facing controls use the language of the person who presses them.
     var speakAction: String {
@@ -35,6 +35,8 @@ enum CaptureLanguage: String, CaseIterable, Sendable, Codable {
         case .german: "Deutsch sprechen"
         case .dutch: "Nederlands spreken"
         case .russian: "Говорить по-русски"
+        case .italian: "Parlare italiano"
+        case .hindi: "हिन्दी में बोलें"
         }
     }
     var finishAction: String {
@@ -48,16 +50,18 @@ enum CaptureLanguage: String, CaseIterable, Sendable, Codable {
         case .german: "Beenden und übersetzen"
         case .dutch: "Afronden en vertalen"
         case .russian: "Завершить и перевести"
+        case .italian: "Termina e traduci"
+        case .hindi: "समाप्त करें और अनुवाद करें"
         }
     }
     var code: String { self == .chinese ? "zh-Hans" : String(rawValue.prefix(2)) }
     /// Used only to interpret old English/Spanish data and provide a safe first choice.
     var defaultTarget: Self { self == .english ? .spanish : .english }
     var mode: TranscriptLanguage {
-        switch self { case .english: .english; case .spanish: .spanish; case .french: .french; case .korean: .korean; case .japanese: .japanese; case .chinese: .chinese; case .german: .german; case .dutch: .dutch; case .russian: .russian }
+        switch self { case .english: .english; case .spanish: .spanish; case .french: .french; case .korean: .korean; case .japanese: .japanese; case .chinese: .chinese; case .german: .german; case .dutch: .dutch; case .russian: .russian; case .italian: .italian; case .hindi: .hindi }
     }
     var greeting: String {
-        switch self { case .english: "Hello"; case .spanish: "Hola"; case .french: "Bonjour"; case .korean: "안녕하세요"; case .japanese: "こんにちは"; case .chinese: "你好"; case .german: "Hallo"; case .dutch: "Hallo"; case .russian: "Здравствуйте" }
+        switch self { case .english: "Hello"; case .spanish: "Hola"; case .french: "Bonjour"; case .korean: "안녕하세요"; case .japanese: "こんにちは"; case .chinese: "你好"; case .german: "Hallo"; case .dutch: "Hallo"; case .russian: "Здравствуйте"; case .italian: "Ciao"; case .hindi: "नमस्ते" }
     }
 }
 
@@ -196,10 +200,12 @@ final class AppSettings {
     var germanColor: LanguageColor { didSet { defaults.set(germanColor.rawValue, forKey: "germanLanguageColor") } }
     var dutchColor: LanguageColor { didSet { defaults.set(dutchColor.rawValue, forKey: "dutchLanguageColor") } }
     var russianColor: LanguageColor { didSet { defaults.set(russianColor.rawValue, forKey: "russianLanguageColor") } }
+    var italianColor: LanguageColor { didSet { defaults.set(italianColor.rawValue, forKey: "italianLanguageColor") } }
+    var hindiColor: LanguageColor { didSet { defaults.set(hindiColor.rawValue, forKey: "hindiLanguageColor") } }
     func color(for language: CaptureLanguage) -> LanguageColor {
-        switch language { case .english: englishColor; case .spanish: spanishColor; case .french: frenchColor; case .korean: koreanColor; case .japanese: japaneseColor; case .chinese: chineseColor; case .german: germanColor; case .dutch: dutchColor; case .russian: russianColor }
+        switch language { case .english: englishColor; case .spanish: spanishColor; case .french: frenchColor; case .korean: koreanColor; case .japanese: japaneseColor; case .chinese: chineseColor; case .german: germanColor; case .dutch: dutchColor; case .russian: russianColor; case .italian: italianColor; case .hindi: hindiColor }
     }
-    func restoreLanguageColors() { englishColor = .blue; spanishColor = .green; frenchColor = .purple; koreanColor = .orange; japaneseColor = .purple; chineseColor = .orange; germanColor = .purple; dutchColor = .orange; russianColor = .green }
+    func restoreLanguageColors() { englishColor = .blue; spanishColor = .green; frenchColor = .purple; koreanColor = .orange; japaneseColor = .purple; chineseColor = .orange; germanColor = .purple; dutchColor = .orange; russianColor = .green; italianColor = .green; hindiColor = .orange }
     var transcriptionLanguage: String { captureLanguage.rawValue }
 
     init(defaults: UserDefaults = .standard) {
@@ -207,6 +213,8 @@ final class AppSettings {
         germanColor = LanguageColor(rawValue: defaults.string(forKey: "germanLanguageColor") ?? "") ?? .purple
         dutchColor = LanguageColor(rawValue: defaults.string(forKey: "dutchLanguageColor") ?? "") ?? .orange
         russianColor = LanguageColor(rawValue: defaults.string(forKey: "russianLanguageColor") ?? "") ?? .green
+        italianColor = LanguageColor(rawValue: defaults.string(forKey: "italianLanguageColor") ?? "") ?? .green
+        hindiColor = LanguageColor(rawValue: defaults.string(forKey: "hindiLanguageColor") ?? "") ?? .orange
 
         japaneseColor = LanguageColor(rawValue: defaults.string(forKey: "japaneseLanguageColor") ?? "") ?? .purple
         chineseColor = LanguageColor(rawValue: defaults.string(forKey: "chineseLanguageColor") ?? "") ?? .orange

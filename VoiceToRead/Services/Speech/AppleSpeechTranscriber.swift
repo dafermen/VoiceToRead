@@ -299,7 +299,7 @@ private enum AppleLiveSpeechModule: Sendable {
     }
 }
 
-/// Apple reports the current per-app limit; never assume that all nine languages can
+/// Apple reports the current per-app limit; never assume that all available languages can
 /// hold a reservation simultaneously. Normalize variants using the same SDK resolver.
 @available(iOS 26.0, *)
 @MainActor
